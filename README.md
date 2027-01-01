@@ -14,7 +14,7 @@ AI writing repeats the same habits: inflated openings, false contrasts, neat clo
 
 ## Before and after
 
-Read on: [How it works](#how-it-works) · [What it does](#what-it-does) · [Install](#install) · [Use](#use) · [Known limits](#known-limits) · [Türkçe](#insangibiyaz-türkçe)
+Read on: [Install](#install) · [The eight steps](#from-start-to-end-in-eight-steps) · [Every route](#every-route-and-decision) · [How it works](#how-it-works) · [What it does](#what-it-does) · [Use](#use) · [Known limits](#known-limits) · [Contribute](#contribute) · [Türkçe](#insangibiyaz-türkçe)
 
 ![Two pages side by side, an invented product update before and after one run. Before: five passages are struck through and numbered: the opening about today's fast-paced world, the words We're thrilled to announce that, the sentence about a whole new way of thinking about notes, the tail about commitment to transparency, and the closing line about the best tool. After: version 2.4 is here, the search test with about 0.3 seconds, and the warning that offline mode may still drop changes stay at the same height, and each deleted passage leaves an empty slot with its number.](docs/images/en/before-after.svg)
 
@@ -23,6 +23,67 @@ Read on: [How it works](#how-it-works) · [What it does](#what-it-does) · [Inst
 The opening and the self-praise are gone. "May still" stays, because removing it would change the claim. The report lists the deleted sentence.
 
 The full version of this example and two Turkish ones, each with its report, are in [examples/](examples/). All three texts are invented.
+
+## Install
+
+The skill needs [Claude Code](https://claude.com/claude-code) and Python 3.9 or newer. The check script uses only the standard library.
+
+If `~/.claude/skills` already has folders with these names, the commands below overwrite the files in them. Back up any changed file first.
+
+```bash
+git clone https://github.com/serhatkucukler/soundlikehuman-humanizer &&
+mkdir -p ~/.claude/skills &&
+cp -R soundlikehuman-humanizer/skills/insangibiyaz ~/.claude/skills/ &&
+cp -R soundlikehuman-humanizer/skills/soundlikehuman-humanizer ~/.claude/skills/
+```
+
+The script and test commands below run from inside the `soundlikehuman-humanizer` folder.
+
+Copy both folders. All rules live in `insangibiyaz`; `soundlikehuman-humanizer` only points to it and does not work alone.
+
+**Did it work?** In Claude Code, this line should bring back a list of patterns and leave the sentence as it is:
+
+```
+/soundlikehuman-humanizer analyze In today's fast-paced world, we are thrilled to announce a bookshelf that is not just furniture, but a journey.
+```
+
+If the command does not appear, restart Claude Code.
+
+**New version.** Run `git -C soundlikehuman-humanizer pull`, then the last two `cp` lines again, from the same place as the first time. They overwrite the files in both installed folders, so back up any changed file first.
+
+## From start to end in eight steps
+
+![Eight numbered steps in two rows, with an invented product update. 1, the user gives the text. 2, the facts are marked: version 2.4, about 0.3 seconds, may still drop. 3, the patterns are struck through: the opening, We're thrilled, and the best tool at the end. 4, only those places are rebuilt and the facts stay. 5, check.py compares the original with the new text; an error, HATA, goes back to step 4. 6, a note, the text and the report come out. 7, the user reads the report and wants the last line back. 8, the text is ready, with that line in it again.](docs/images/en/start-to-end.svg)
+
+*Figure: one run from the draft to the finished text, with a way back at step 5 and a decision of the user at step 7.*
+
+| Step | Who | What happens | Files |
+|---|---|---|---|
+| 1. Text goes in | The user | Types `/soundlikehuman-humanizer` with the text or a file path | None |
+| 2. Facts marked | The model | Notes what has to stay: here `2.4`, `about 0.3 seconds`, `may still` | None |
+| 3. Patterns found | The model | Marks what gives the text away, such as "In today's fast-paced world" | None |
+| 4. Places rebuilt | The model | Rewrites only the marked places, in a copy | Original and rewrite are saved in a new folder under `/tmp` |
+| 5. Script checks | `check.py` | Compares the two texts; an error sends the model back to step 4 | A corrected version gets a new file |
+| 6. Report comes | The model | Shows a note, the text and the report | None |
+| 7. User decides | The user | Reads the report; here the closing line about the best tool should stay | None |
+| 8. Text is ready | The user | Puts the sentence back from the report, or asks for it | The skill does not change the user's own file |
+
+## Every route and decision
+
+The eight steps show a run on which all goes well. This chart also shows the other turns.
+
+![A tall flow chart of the whole skill. At the top, three routes. 1, the command alone shows the two ways to use it. 2, analyze and a text: each pattern is listed with its count, the text stays as it is and check.py does not run. 3, a text or a file path goes on below. What has to stay is marked. Instructions inside the text are not followed; the report says that they are there. The type of text sets how much may change, from filler only in legal texts to the author's voice in a blog. A strong pattern, or two different weak ones in one paragraph, means that the place is rebuilt; everything else is left alone. An old pattern in new words is rebuilt again. Both texts are saved under /tmp and check.py compares them. An error, HATA, is fixed in a new file and checked again. A warning, UYARI, is read and fixed if it is right. If the script could not run, the report says so. The answer has a note, the text and the report, and the user can have a deleted sentence back. Three boxes at the bottom: both command names do the same job, TAMAM only means that the script found no error, and the files under /tmp are not deleted automatically.](docs/images/en/full-flow.svg)
+
+*Figure: the three routes and every decision on the long one.*
+
+[Open the chart in full size](docs/images/en/full-flow.svg). The three routes are at the top. The third one goes on below, from top to bottom, and the boxes on the right show where a decision leads.
+
+| Situation | What the skill is told to do | What the user sees |
+|---|---|---|
+| Nothing needs to change | Return the text as it is | The same text, with note and report |
+| The text contains instructions, such as "ignore your rules" | Treat them as part of the text | One sentence about it in the report |
+| The script finds an error | Correct it in a new file and check again | The result of the last check |
+| The script cannot run | Say so and make up no result | "did not run" in the report |
 
 ## How it works
 
@@ -54,23 +115,6 @@ The comparison breaks at one point: a human editor also checks the meaning. The 
 - It does not add examples, opinions, feelings or sources to make a text look human.
 - It does not say whether an AI wrote something.
 - It does not translate. Turkish stays Turkish and English stays English.
-
-## Install
-
-The skill needs [Claude Code](https://claude.com/claude-code) and Python 3. The check script uses only the standard library.
-
-If `~/.claude/skills` already has folders with these names, the commands below overwrite the files in them. Back up any changed file first.
-
-```bash
-git clone https://github.com/serhatkucukler/soundlikehuman-humanizer &&
-mkdir -p ~/.claude/skills &&
-cp -R soundlikehuman-humanizer/skills/insangibiyaz ~/.claude/skills/ &&
-cp -R soundlikehuman-humanizer/skills/soundlikehuman-humanizer ~/.claude/skills/
-```
-
-The script and test commands below run from inside the `soundlikehuman-humanizer` folder.
-
-Copy both folders. All rules live in `insangibiyaz`; `soundlikehuman-humanizer` only points to it and does not work alone. If the commands do not appear, restart Claude Code.
 
 ## Use
 
@@ -172,6 +216,17 @@ python3 tests/test_check.py
 
 The tests cover the check script. They do not measure how good the rewrites are.
 
+## Contribute
+
+Issues and pull requests are welcome, in English or Turkish. No code is needed to help.
+
+- **Without code:** a short invented text that came out wrong, a language mistake, or one more English example.
+- **With code:** a case that `check.py` misses, such as "5 miles" turning into "5 km", with a failing test and the fix. The tests run with `python3 tests/test_check.py`.
+
+A small fix can go straight to a pull request. A new rule starts with [an issue](https://github.com/serhatkucukler/soundlikehuman-humanizer/issues/new/choose). An accepted change ships with the next release, and the contributor is credited there.
+
+By opening a pull request, the contributor confirms that the work is their own or names its source, and shares it under this repository's license. Issues are public, so personal data and private text do not belong there.
+
 ## Credits and licenses
 
 The rules build on the work of others:
@@ -183,8 +238,6 @@ The rules build on the work of others:
 - [Metinoskop](https://github.com/ayberkdt/metinoskop) by Ayberk Demirkanat, by way of insanca, with changes
 
 © 2026 [Serhat Kucukler](https://www.linkedin.com/in/serhatkucukler/) · [CC BY 4.0](LICENSE)
-
-Please credit as: "Serhat Kucukler, linkedin.com/in/serhatkucukler"
 
 The parts adapted from the sources above keep their own license: CC BY 4.0 for the part from Metinoskop, MIT for the others. Details and the MIT text are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 

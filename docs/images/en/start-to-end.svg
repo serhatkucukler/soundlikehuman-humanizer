@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1044" width="1200" height="1044" role="img" aria-labelledby="t d">
+<title id="t">From a stiff draft to a text the user has read.</title>
+<desc id="d">Eight numbered steps in two rows. Top row: 1, the user gives the text. 2, the facts are marked: version 2.4, about 0.3 seconds, may still drop. 3, the patterns are found and struck through: the opening, we&#x27;re thrilled, and the best tool at the end. 4, only those places are rebuilt and the facts stay. Bottom row: 5, check.py compares the original with the new text; an error goes back to step 4. 6, a note, the text and the report come out. 7, the user reads the report and wants the last line, the best tool, back. 8, the text is ready, with that line in it again.</desc>
+<style>
+.s { font-family: -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+.h { font-family: Georgia, 'Times New Roman', serif; }
+.m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace; }
+.b { font-weight: 700; }
+</style>
+<defs><marker id="ok-22252B" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#22252B"/></marker><marker id="ok-A63D22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#A63D22"/></marker></defs>
+<rect width="1200" height="1044" rx="18" fill="#F6F4EF"/>
+<text x="56" y="88" class="h b" font-size="46" fill="#22252B" data-w="1088">From a stiff draft to a text the user has read.</text>
+<text x="56" y="130" class="s" font-size="23" fill="#5C6069" data-w="1088">/soundlikehuman-humanizer from start to end. The product update is invented.</text>
+<rect x="40" y="452" width="1120" height="8" rx="4" fill="#8D8A83" stroke="none" stroke-width="0"/>
+<rect x="40" y="876" width="1120" height="8" rx="4" fill="#8D8A83" stroke="none" stroke-width="0"/>
+<rect x="68" y="434" width="244" height="44" rx="22" fill="#FFFFFF" stroke="#22252B" stroke-width="3"/>
+<circle cx="92" cy="456" r="19" fill="#22252B" stroke="none" stroke-width="0"/>
+<text x="92" y="463" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">1</text>
+<text x="120" y="463" class="h b" font-size="20" fill="#22252B" data-w="184">Text goes in</text>
+<text x="190" y="506" class="s" font-size="19" fill="#5C6069" text-anchor="middle" data-w="262">pasted, or a file path</text>
+<path d="M300 330H340" fill="none" stroke="#22252B" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-22252B)"/>
+<rect x="341" y="434" width="244" height="44" rx="22" fill="#FFFFFF" stroke="#22252B" stroke-width="3"/>
+<circle cx="365" cy="456" r="19" fill="#22252B" stroke="none" stroke-width="0"/>
+<text x="365" y="463" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">2</text>
+<text x="393" y="463" class="h b" font-size="20" fill="#22252B" data-w="184">Facts marked</text>
+<text x="463" y="506" class="s" font-size="19" fill="#5C6069" text-anchor="middle" data-w="262">these have to stay</text>
+<path d="M587 330H611" fill="none" stroke="#22252B" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-22252B)"/>
+<rect x="615" y="434" width="244" height="44" rx="22" fill="#FFFFFF" stroke="#22252B" stroke-width="3"/>
+<circle cx="639" cy="456" r="19" fill="#22252B" stroke="none" stroke-width="0"/>
+<text x="639" y="463" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">3</text>
+<text x="667" y="463" class="h b" font-size="20" fill="#22252B" data-w="184">Patterns found</text>
+<text x="737" y="506" class="s" font-size="19" fill="#5C6069" text-anchor="middle" data-w="262">these can go</text>
+<path d="M861 330H885" fill="none" stroke="#22252B" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-22252B)"/>
+<rect x="888" y="434" width="244" height="44" rx="22" fill="#FFFFFF" stroke="#22252B" stroke-width="3"/>
+<circle cx="912" cy="456" r="19" fill="#22252B" stroke="none" stroke-width="0"/>
+<text x="912" y="463" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">4</text>
+<text x="940" y="463" class="h b" font-size="20" fill="#22252B" data-w="184">Places rebuilt</text>
+<text x="1010" y="506" class="s" font-size="19" fill="#5C6069" text-anchor="middle" data-w="262">the rest is not touched</text>
+<path d="M117 368L114 425" stroke="#22252B" stroke-width="14" stroke-linecap="round" fill="none"/>
+<path d="M143 368L146 425" stroke="#22252B" stroke-width="14" stroke-linecap="round" fill="none"/>
+<path d="M100 374V312a30 28 0 0 1 60 0V374z" fill="#34508F"/>
+<path d="M154 312L210 318" stroke="#34508F" stroke-width="13" stroke-linecap="round" fill="none"/>
+<path d="M106 312L89 356" stroke="#34508F" stroke-width="13" stroke-linecap="round" fill="none"/>
+<circle cx="130" cy="256" r="27" fill="#E6ECF8" stroke="#34508F" stroke-width="4"/>
+<path d="M103 250a27 27 0 0 1 54 0q-20 -14 -54 0z" fill="#34508F"/>
+<circle cx="122" cy="260" r="3" fill="#22252B" stroke="none" stroke-width="0"/>
+<circle cx="140" cy="260" r="3" fill="#22252B" stroke="none" stroke-width="0"/>
+<rect x="196" y="246" width="92" height="122" rx="6" fill="#FFFFFF" stroke="#8D8A83" stroke-width="3"/>
+<path d="M212 274L266 274" stroke="#E6E2D9" stroke-width="6" stroke-linecap="round" fill="none"/>
+<path d="M212 307L266 307" stroke="#E6E2D9" stroke-width="6" stroke-linecap="round" fill="none"/>
+<path d="M212 340L266 340" stroke="#E6E2D9" stroke-width="6" stroke-linecap="round" fill="none"/>
+<rect x="355" y="188" width="216" height="238" rx="6" fill="#FFFFFF" stroke="#8D8A83" stroke-width="3"/>
+<path d="M371 216L549 216" stroke="#E6E2D9" stroke-width="6" stroke-linecap="round" fill="none"/>
+<path d="M371 249L549 249" stroke="#E6E2D9" stroke-width="6" stroke-linecap="round" fill="none"/>
+<rect x="367" y="267" width="192" height="29" rx="5" fill="#DFF1EE" stroke="#0F6660" stroke-width="2"/>
+<text x="373" y="288" class="s b" font-size="18" fill="#0F6660" data-w="188">version 2.4</text>
+<rect x="367" y="300" width="192" height="29" rx="5" fill="#DFF1EE" stroke="#0F6660" stroke-width="2"/>
+<text x="373" y="321" class="s b" font-size="18" fill="#0F6660" data-w="188">about 0.3 seconds</text>
+<rect x="367" y="333" width="192" height="29" rx="5" fill="#DFF1EE" stroke="#0F6660" stroke-width="2"/>
+<text x="373" y="354" class="s b" font-size="18" fill="#0F6660" data-w="188">may still drop</text>
+<path d="M371 381L549 381" stroke="#E6E2D9" stroke-width="6" stroke-linecap="round" fill="none"/>
+<rect x="629" y="188" width="216" height="238" rx="6" fill="#FFFFFF" stroke="#8D8A83" stroke-width="3"/>
+<text x="647" y="222" class="s" font-size="18" fill="#A63D22" data-w="188">In today&#x27;s ... world</text>
+<path d="M645 216L827 216" stroke="#A63D22" stroke-width="3" stroke-linecap="round" fill="none"/>
+<text x="647" y="255" class="s" font-size="18" fill="#A63D22" data-w="188">We&#x27;re thrilled</text>
+<path d="M645 249L827 249" stroke="#A63D22" stroke-width="3" stroke-linecap="round" fill="none"/>
+<text x="647" y="288" class="s" font-size="18" fill="#22252B" data-w="188">version 2.4</text>
+<text x="647" y="321" class="s" font-size="18" fill="#22252B" data-w="188">about 0.3 seconds</text>
+<text x="647" y="354" class="s" font-size="18" fill="#22252B" data-w="188">may still drop</text>
+<text x="647" y="387" class="s" font-size="18" fill="#A63D22" data-w="188">the best tool ...</text>
+<path d="M645 381L827 381" stroke="#A63D22" stroke-width="3" stroke-linecap="round" fill="none"/>
+<rect x="902" y="188" width="216" height="238" rx="6" fill="#FFFFFF" stroke="#0F6660" stroke-width="3"/>
+<rect x="916" y="203" width="188" height="24" rx="5" fill="none" stroke="#8D8A83" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="916" y="236" width="188" height="24" rx="5" fill="none" stroke="#8D8A83" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="920" y="288" class="s" font-size="18" fill="#22252B" data-w="188">version 2.4</text>
+<text x="920" y="321" class="s" font-size="18" fill="#22252B" data-w="188">about 0.3 seconds</text>
+<text x="920" y="354" class="s" font-size="18" fill="#22252B" data-w="188">may still drop</text>
+<rect x="916" y="368" width="188" height="24" rx="5" fill="none" stroke="#8D8A83" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M912 225L868 243" stroke="#22252B" stroke-width="5" stroke-linecap="round" fill="none"/>
+<circle cx="858" cy="247" r="9" fill="none" stroke="#22252B" stroke-width="5"/>
+<path d="M912 243L868 225" stroke="#22252B" stroke-width="5" stroke-linecap="round" fill="none"/>
+<circle cx="858" cy="221" r="9" fill="none" stroke="#22252B" stroke-width="5"/>
+<path d="M1070 524V596" fill="none" stroke="#22252B" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-22252B)"/>
+<path d="M950 596V524" fill="none" stroke="#A63D22" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-A63D22)"/>
+<text x="936" y="566" class="s b" font-size="19" fill="#A63D22" text-anchor="end" data-w="220">HATA (error): fix it</text>
+<rect x="912" y="604" width="196" height="72" rx="8" fill="#FFFFFF" stroke="#22252B" stroke-width="3"/>
+<text x="1010" y="638" class="m b" font-size="21" fill="#22252B" text-anchor="middle" data-w="172">check.py</text>
+<text x="1010" y="664" class="s" font-size="18" fill="#5C6069" text-anchor="middle" data-w="192">numbers, units, links</text>
+<rect x="916" y="704" width="82" height="138" rx="6" fill="#FFFFFF" stroke="#8D8A83" stroke-width="3"/>
+<path d="M932 732L976 732" stroke="#E6E2D9" stroke-width="6" stroke-linecap="round" fill="none"/>
+<path d="M932 765L976 765" stroke="#E6E2D9" stroke-width="6" stroke-linecap="round" fill="none"/>
+<path d="M932 798L976 798" stroke="#E6E2D9" stroke-width="6" stroke-linecap="round" fill="none"/>
+<path d="M932 831L976 831" stroke="#E6E2D9" stroke-width="6" stroke-linecap="round" fill="none"/>
+<rect x="1022" y="704" width="82" height="138" rx="6" fill="#FFFFFF" stroke="#0F6660" stroke-width="3"/>
+<path d="M1038 732L1082 732" stroke="#E6E2D9" stroke-width="6" stroke-linecap="round" fill="none"/>
+<path d="M1038 765L1082 765" stroke="#E6E2D9" stroke-width="6" stroke-linecap="round" fill="none"/>
+<path d="M1038 798L1082 798" stroke="#E6E2D9" stroke-width="6" stroke-linecap="round" fill="none"/>
+<path d="M1038 831L1082 831" stroke="#E6E2D9" stroke-width="6" stroke-linecap="round" fill="none"/>
+<text x="1010" y="782" class="s b" font-size="26" fill="#22252B" text-anchor="middle" data-w="24">?</text>
+<rect x="636" y="604" width="202" height="240" rx="6" fill="#FFFFFF" stroke="#8D8A83" stroke-width="3"/>
+<text x="656" y="638" class="s b" font-size="19" fill="#5C6069" data-w="170">* Note</text>
+<text x="656" y="700" class="s b" font-size="19" fill="#0F6660" data-w="170">Text</text>
+<text x="656" y="776" class="s b" font-size="19" fill="#A63D22" data-w="170">Report</text>
+<path d="M652 654L822 654" stroke="#8D8A83" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M652 744L822 744" stroke="#8D8A83" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M656 716L806 716" stroke="#E6E2D9" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M656 730L806 730" stroke="#E6E2D9" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M656 796L806 796" stroke="#FBE8E2" stroke-width="6" stroke-linecap="round" fill="none"/>
+<path d="M656 812L806 812" stroke="#DFF1EE" stroke-width="6" stroke-linecap="round" fill="none"/>
+<path d="M656 828L806 828" stroke="#E6E2D9" stroke-width="6" stroke-linecap="round" fill="none"/>
+<path d="M407 792L404 849" stroke="#22252B" stroke-width="14" stroke-linecap="round" fill="none"/>
+<path d="M433 792L436 849" stroke="#22252B" stroke-width="14" stroke-linecap="round" fill="none"/>
+<path d="M390 798V736a30 28 0 0 1 60 0V798z" fill="#34508F"/>
+<path d="M444 736L504 738" stroke="#34508F" stroke-width="13" stroke-linecap="round" fill="none"/>
+<path d="M396 736L379 780" stroke="#34508F" stroke-width="13" stroke-linecap="round" fill="none"/>
+<circle cx="420" cy="680" r="27" fill="#E6ECF8" stroke="#34508F" stroke-width="4"/>
+<path d="M393 674a27 27 0 0 1 54 0q-20 -14 -54 0z" fill="#34508F"/>
+<circle cx="412" cy="684" r="3" fill="#22252B" stroke="none" stroke-width="0"/>
+<circle cx="430" cy="684" r="3" fill="#22252B" stroke="none" stroke-width="0"/>
+<path d="M384 572H586a12 12 0 0 1 12 12V632a12 12 0 0 1 -12 12H460L446 672L432 644H384a12 12 0 0 1 -12 -12V584a12 12 0 0 1 12 -12z" fill="#E6ECF8" stroke="#34508F" stroke-width="3" stroke-linejoin="round"/>
+<text x="392" y="608" class="s" font-size="20" fill="#22252B" data-w="186">The last line</text>
+<text x="392" y="635" class="s" font-size="20" fill="#22252B" data-w="186">goes back in.</text>
+<rect x="486" y="712" width="66" height="82" rx="5" fill="#FFFFFF" stroke="#A63D22" stroke-width="3"/>
+<path d="M496 730L542 730" stroke="#A63D22" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M496 745L542 745" stroke="#A63D22" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M496 760L542 760" stroke="#A63D22" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M496 775L542 775" stroke="#A63D22" stroke-width="4" stroke-linecap="round" fill="none"/>
+<rect x="82" y="604" width="216" height="240" rx="6" fill="#FFFFFF" stroke="#34508F" stroke-width="3"/>
+<text x="100" y="638" class="s" font-size="18" fill="#22252B" data-w="188">version 2.4</text>
+<text x="100" y="671" class="s" font-size="18" fill="#22252B" data-w="188">about 0.3 seconds</text>
+<text x="100" y="704" class="s" font-size="18" fill="#22252B" data-w="188">may still drop</text>
+<text x="100" y="737" class="s" font-size="18" fill="#34508F" data-w="188">the best tool ...</text>
+<path d="M900 744H850" fill="none" stroke="#22252B" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-22252B)"/>
+<path d="M624 744H566" fill="none" stroke="#22252B" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-22252B)"/>
+<path d="M348 744H308" fill="none" stroke="#22252B" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-22252B)"/>
+<rect x="888" y="858" width="244" height="44" rx="22" fill="#FFFFFF" stroke="#22252B" stroke-width="3"/>
+<circle cx="912" cy="880" r="19" fill="#22252B" stroke="none" stroke-width="0"/>
+<text x="912" y="887" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">5</text>
+<text x="940" y="887" class="h b" font-size="20" fill="#22252B" data-w="184">Script checks</text>
+<text x="1010" y="930" class="s" font-size="19" fill="#5C6069" text-anchor="middle" data-w="262">original against new text</text>
+<rect x="615" y="858" width="244" height="44" rx="22" fill="#FFFFFF" stroke="#22252B" stroke-width="3"/>
+<circle cx="639" cy="880" r="19" fill="#22252B" stroke="none" stroke-width="0"/>
+<text x="639" y="887" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">6</text>
+<text x="667" y="887" class="h b" font-size="20" fill="#22252B" data-w="184">Report comes</text>
+<text x="737" y="930" class="s" font-size="19" fill="#5C6069" text-anchor="middle" data-w="262">changes and cuts</text>
+<rect x="341" y="858" width="244" height="44" rx="22" fill="#FFFFFF" stroke="#22252B" stroke-width="3"/>
+<circle cx="365" cy="880" r="19" fill="#22252B" stroke="none" stroke-width="0"/>
+<text x="365" y="887" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">7</text>
+<text x="393" y="887" class="h b" font-size="20" fill="#22252B" data-w="184">User decides</text>
+<text x="463" y="930" class="s" font-size="19" fill="#5C6069" text-anchor="middle" data-w="262">reads the report first</text>
+<rect x="68" y="858" width="244" height="44" rx="22" fill="#FFFFFF" stroke="#22252B" stroke-width="3"/>
+<circle cx="92" cy="880" r="19" fill="#22252B" stroke="none" stroke-width="0"/>
+<text x="92" y="887" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">8</text>
+<text x="120" y="887" class="h b" font-size="20" fill="#22252B" data-w="184">Text is ready</text>
+<text x="190" y="930" class="s" font-size="19" fill="#5C6069" text-anchor="middle" data-w="262">with the line put back</text>
+<rect x="56" y="992" width="1088" height="2" rx="0" fill="#D8D2C6" stroke="none" stroke-width="0"/>
+<text x="600" y="1024" class="s" font-size="17" fill="#5C6069" text-anchor="middle" data-w="1088">© 2027 Serhat Kucukler (serhatkucukler) · CC BY 4.0 · github.com/serhatkucukler/soundlikehuman-humanizer</text>
+</svg>

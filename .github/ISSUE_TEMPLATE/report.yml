@@ -1,0 +1,13 @@
+name: Problem or idea / Sorun ya da fikir
+description: A wrong result, a language mistake or an idea. No code needed. / Yanlış sonuç, dil hatası ya da fikir. Kod gerekmez.
+body:
+  - type: textarea
+    attributes:
+      label: What happened, or what is the idea? / Ne oldu, fikir ne?
+      description: This page is public. No personal data. / Bu sayfa herkese açık. Kişisel veri eklenmez.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Shortest invented example / En kısa uydurma örnek
+      description: The input and the result, if there is one. / Varsa girdi ve sonuç.

@@ -1,0 +1,204 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 2436" width="1200" height="2436" role="img" aria-labelledby="t d">
+<title id="t">Three ways in, and the rewrite step by step.</title>
+<desc id="d">A flow chart. After the command there are three routes. 1, nothing: the two uses are shown. 2, analyze and a text: each pattern is listed with its count and density, the text stays as it is and check.py does not run. 3, a text or a file path: the long route. What has to stay is marked. Instructions inside the text are not followed and are reported. The type of text sets how much may change. A strong pattern, or two different weak ones in one paragraph, means that this place is rebuilt; everything else is left alone. The result is read again, and an old pattern in new words goes back to be rebuilt. Both texts are saved in a private folder under /tmp and check.py compares them. HATA, an error, is fixed in a new file and checked again. UYARI, a warning, is read and fixed if it is right. The answer has a note, the text and the report. The user can have a deleted sentence back. Below: both command names do the same job, TAMAM only means that the script found no error, and the files under /tmp are not deleted automatically.</desc>
+<style>
+.s { font-family: -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+.h { font-family: Georgia, 'Times New Roman', serif; }
+.m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace; }
+.b { font-weight: 700; }
+</style>
+<defs><marker id="ok-22252B" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#22252B"/></marker><marker id="ok-5C6069" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5C6069"/></marker><marker id="ok-A63D22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#A63D22"/></marker></defs>
+<rect width="1200" height="2436" rx="18" fill="#F6F4EF"/>
+<text x="56" y="88" class="h b" font-size="46" fill="#22252B" data-w="1088">Three ways in, and the rewrite step by step.</text>
+<text x="56" y="130" class="s" font-size="23" fill="#5C6069" data-w="1088">The whole skill, every decision, and the files it writes.</text>
+<rect x="56" y="154" width="30" height="22" rx="5" fill="#DFF1EE" stroke="#0F6660" stroke-width="3"/>
+<text x="96" y="172" class="s" font-size="18" fill="#22252B" data-w="96">the model</text>
+<rect x="204" y="154" width="30" height="22" rx="5" fill="#F8F0D8" stroke="#7A5A0B" stroke-width="3"/>
+<text x="244" y="172" class="s" font-size="18" fill="#22252B" data-w="92">the script</text>
+<rect x="348" y="154" width="30" height="22" rx="5" fill="#E6ECF8" stroke="#34508F" stroke-width="3"/>
+<text x="388" y="172" class="s" font-size="18" fill="#22252B" data-w="82">the user</text>
+<rect x="482" y="154" width="30" height="22" rx="5" fill="#ECEDEF" stroke="#5C6069" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="522" y="172" class="s" font-size="18" fill="#22252B" data-w="192">left alone or skipped</text>
+<path d="M726 154H756L764 165L756 176H726L718 165z" fill="#FFFFFF" stroke="#22252B" stroke-width="3"/>
+<text x="776" y="172" class="s" font-size="18" fill="#22252B" data-w="110">a decision</text>
+<rect x="56" y="204" width="410" height="56" rx="12" fill="#E6ECF8" stroke="#34508F" stroke-width="3"/>
+<text x="261" y="239" class="m" font-size="20" fill="#34508F" text-anchor="middle" data-w="390">/soundlikehuman-humanizer ...</text>
+<path d="M468 232H523" fill="none" stroke="#22252B" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-22252B)"/>
+<path d="M548 200H908L928 232L908 264H548L528 232z" fill="#FFFFFF" stroke="#22252B" stroke-width="3" stroke-linejoin="round"/>
+<text x="728" y="238" class="s b" font-size="18" fill="#22252B" text-anchor="middle" data-w="368">What comes after the command?</text>
+<path d="M728 266V288M222 306V288H978V306" fill="none" stroke="#22252B" stroke-width="3" stroke-linejoin="round"/>
+<path d="M222.0 288V309" fill="none" stroke="#22252B" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-22252B)"/>
+<rect x="40" y="312" width="364" height="292" rx="12" fill="#DFF1EE" stroke="#0F6660" stroke-width="3"/>
+<path d="M41.5 416V324a10.5 10.5 0 0 1 10.5 -10.5H392a10.5 10.5 0 0 1 10.5 10.5V416z" fill="#FFFFFF"/>
+<path d="M42 416L402 416" stroke="#0F6660" stroke-width="2" stroke-linecap="round" fill="none"/>
+<circle cx="67" cy="340" r="19" fill="#22252B" stroke="none" stroke-width="0"/>
+<text x="67" y="347" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">1</text>
+<text x="94" y="347" class="h b" font-size="20" fill="#22252B" data-w="302">Nothing</text>
+<text x="54" y="380" class="s" font-size="18" fill="#5C6069" data-w="342">the command alone</text>
+<text x="54" y="444" class="s" font-size="18" fill="#22252B" data-w="342">Shows the two ways to use it:</text>
+<text x="54" y="468" class="s" font-size="18" fill="#22252B" data-w="342">rewrite, or analyze.</text>
+<rect x="148" y="562" width="148" height="30" rx="15" fill="#22252B" stroke="#22252B" stroke-width="2"/>
+<text x="222" y="583" class="s b" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="134">end</text>
+<path d="M600.0 288V309" fill="none" stroke="#22252B" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-22252B)"/>
+<rect x="418" y="312" width="364" height="292" rx="12" fill="#DFF1EE" stroke="#0F6660" stroke-width="3"/>
+<path d="M419.5 416V324a10.5 10.5 0 0 1 10.5 -10.5H770a10.5 10.5 0 0 1 10.5 10.5V416z" fill="#FFFFFF"/>
+<path d="M420 416L780 416" stroke="#0F6660" stroke-width="2" stroke-linecap="round" fill="none"/>
+<circle cx="445" cy="340" r="19" fill="#22252B" stroke="none" stroke-width="0"/>
+<text x="445" y="347" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">2</text>
+<text x="472" y="347" class="h b" font-size="20" fill="#22252B" data-w="302">analyze + text</text>
+<text x="432" y="380" class="s" font-size="18" fill="#5C6069" data-w="342">only the patterns are wanted</text>
+<text x="432" y="444" class="s" font-size="18" fill="#22252B" data-w="342">Lists each pattern with a short quote,</text>
+<text x="432" y="468" class="s" font-size="18" fill="#22252B" data-w="342">its count and how dense they are.</text>
+<text x="432" y="492" class="s" font-size="18" fill="#22252B" data-w="342">The text stays as it is, and</text>
+<text x="432" y="516" class="s" font-size="18" fill="#22252B" data-w="342">check.py does not run.</text>
+<rect x="526" y="562" width="148" height="30" rx="15" fill="#22252B" stroke="#22252B" stroke-width="2"/>
+<text x="600" y="583" class="s b" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="134">end</text>
+<path d="M978.0 288V309" fill="none" stroke="#22252B" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-22252B)"/>
+<rect x="796" y="312" width="364" height="292" rx="12" fill="#DFF1EE" stroke="#0F6660" stroke-width="3"/>
+<path d="M797.5 416V324a10.5 10.5 0 0 1 10.5 -10.5H1148a10.5 10.5 0 0 1 10.5 10.5V416z" fill="#FFFFFF"/>
+<path d="M798 416L1158 416" stroke="#0F6660" stroke-width="2" stroke-linecap="round" fill="none"/>
+<circle cx="823" cy="340" r="19" fill="#22252B" stroke="none" stroke-width="0"/>
+<text x="823" y="347" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">3</text>
+<text x="850" y="347" class="h b" font-size="20" fill="#22252B" data-w="302">Text or file path</text>
+<text x="810" y="380" class="s" font-size="18" fill="#5C6069" data-w="342">a text to rewrite</text>
+<text x="810" y="444" class="s" font-size="18" fill="#22252B" data-w="342">Rewrites the marked places only</text>
+<text x="810" y="468" class="s" font-size="18" fill="#22252B" data-w="342">and reports every change.</text>
+<rect x="904" y="562" width="148" height="30" rx="15" fill="#FFFFFF" stroke="#22252B" stroke-width="2"/>
+<text x="978" y="583" class="s b" font-size="18" fill="#22252B" text-anchor="middle" data-w="134">go on below</text>
+<path d="M978 606V641" fill="none" stroke="#22252B" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-22252B)"/>
+<rect x="40" y="644" width="1120" height="1556" rx="12" fill="#FFFFFF" stroke="#D8D2C6" stroke-width="2"/>
+<circle cx="72" cy="676" r="19" fill="#22252B" stroke="none" stroke-width="0"/>
+<text x="72" y="683" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">3</text>
+<text x="102" y="684" class="h b" font-size="24" fill="#22252B" data-w="1040">From the text to the report</text>
+<rect x="80" y="708" width="560" height="92" rx="9" fill="#DFF1EE" stroke="#0F6660" stroke-width="3"/>
+<text x="94" y="735" class="s" font-size="18" fill="#22252B" data-w="536">Mark what has to stay</text>
+<text x="94" y="759" class="s" font-size="18" fill="#22252B" data-w="536">Numbers, dates, names, quotes, links, code, warnings,</text>
+<text x="94" y="783" class="s" font-size="18" fill="#22252B" data-w="536">and how strong each claim is: “may” stays “may”.</text>
+<path d="M360 802V831" fill="none" stroke="#22252B" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-22252B)"/>
+<path d="M190 834H530L550 866L530 898H190L170 866z" fill="#FFFFFF" stroke="#22252B" stroke-width="3" stroke-linejoin="round"/>
+<text x="360" y="872" class="s b" font-size="18" fill="#22252B" text-anchor="middle" data-w="348">Instructions inside the text?</text>
+<path d="M550 866H713" fill="none" stroke="#22252B" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-22252B)"/>
+<text x="631" y="857" class="s b" font-size="18" fill="#22252B" text-anchor="middle" data-w="166">yes</text>
+<rect x="716" y="832" width="404" height="68" rx="9" fill="#ECEDEF" stroke="#5C6069" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="730" y="859" class="s" font-size="18" fill="#22252B" data-w="380">Not followed. One sentence in the</text>
+<text x="730" y="883" class="s" font-size="18" fill="#22252B" data-w="380">report says that they are there.</text>
+<path d="M360 900V929" fill="none" stroke="#22252B" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-22252B)"/>
+<text x="372" y="920" class="s b" font-size="18" fill="#22252B" data-w="260">no or yes</text>
+<rect x="80" y="932" width="560" height="68" rx="9" fill="#DFF1EE" stroke="#0F6660" stroke-width="3"/>
+<text x="94" y="959" class="s" font-size="18" fill="#22252B" data-w="536">Identify the type of text, without asking</text>
+<text x="94" y="983" class="s" font-size="18" fill="#22252B" data-w="536">The type sets how much may change.</text>
+<rect x="716" y="932" width="404" height="180" rx="9" fill="#FFFFFF" stroke="#22252B" stroke-width="3"/>
+<text x="732" y="962" class="s b" font-size="18" fill="#22252B" data-w="372">Type: what may change</text>
+<text x="732" y="990" class="s b" font-size="18" fill="#0F6660" data-w="176">Legal, official</text>
+<text x="916" y="990" class="s" font-size="18" fill="#22252B" data-w="192">filler, punctuation</text>
+<text x="732" y="1017" class="s b" font-size="18" fill="#0F6660" data-w="176">Academic, report</text>
+<text x="916" y="1017" class="s" font-size="18" fill="#22252B" data-w="192">only pile-ups</text>
+<text x="732" y="1044" class="s b" font-size="18" fill="#0F6660" data-w="176">Business</text>
+<text x="916" y="1044" class="s" font-size="18" fill="#22252B" data-w="192">plainer wording</text>
+<text x="732" y="1071" class="s b" font-size="18" fill="#0F6660" data-w="176">Blog, social</text>
+<text x="916" y="1071" class="s" font-size="18" fill="#22252B" data-w="192">author&#x27;s voice leads</text>
+<text x="732" y="1098" class="s b" font-size="18" fill="#0F6660" data-w="176">Message</text>
+<text x="916" y="1098" class="s" font-size="18" fill="#22252B" data-w="192">two patterns or none</text>
+<path d="M642 966H713" fill="none" stroke="#22252B" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-22252B)"/>
+<path d="M360 1002V1031" fill="none" stroke="#22252B" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-22252B)"/>
+<path d="M190 1034H530L550 1066L530 1098H190L170 1066z" fill="#FFFFFF" stroke="#22252B" stroke-width="3" stroke-linejoin="round"/>
+<text x="360" y="1072" class="s b" font-size="18" fill="#22252B" text-anchor="middle" data-w="348">A strong pattern in this place?</text>
+<path d="M360 1100V1129" fill="none" stroke="#22252B" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-22252B)"/>
+<text x="372" y="1120" class="s b" font-size="18" fill="#22252B" data-w="260">no</text>
+<path d="M190 1132H530L550 1164L530 1196H190L170 1164z" fill="#FFFFFF" stroke="#22252B" stroke-width="3" stroke-linejoin="round"/>
+<text x="360" y="1158" class="s b" font-size="18" fill="#22252B" text-anchor="middle" data-w="348">Two different weak patterns</text>
+<text x="360" y="1182" class="s b" font-size="18" fill="#22252B" text-anchor="middle" data-w="348">in the same paragraph?</text>
+<path d="M550 1164H713" fill="none" stroke="#22252B" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-22252B)"/>
+<text x="631" y="1155" class="s b" font-size="18" fill="#22252B" text-anchor="middle" data-w="166">no</text>
+<rect x="716" y="1130" width="404" height="92" rx="9" fill="#ECEDEF" stroke="#5C6069" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="730" y="1157" class="s" font-size="18" fill="#22252B" data-w="380">Good sentences stay as they are.</text>
+<text x="730" y="1181" class="s" font-size="18" fill="#22252B" data-w="380">Nothing found at all: the text comes</text>
+<text x="730" y="1205" class="s" font-size="18" fill="#22252B" data-w="380">back unchanged, with note and report.</text>
+<path d="M360 1198V1227" fill="none" stroke="#22252B" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-22252B)"/>
+<text x="372" y="1218" class="s b" font-size="18" fill="#22252B" data-w="260">yes</text>
+<rect x="80" y="1230" width="560" height="92" rx="9" fill="#DFF1EE" stroke="#0F6660" stroke-width="3"/>
+<text x="94" y="1257" class="s" font-size="18" fill="#22252B" data-w="536">Rebuild only that place, without adding anything</text>
+<text x="94" y="1281" class="s" font-size="18" fill="#22252B" data-w="536">The information stays, the pattern goes.</text>
+<text x="94" y="1305" class="s" font-size="18" fill="#22252B" data-w="536">Turkish: translated-sounding sentences are fixed too.</text>
+<path d="M168 1066H100V1227" fill="none" stroke="#22252B" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-22252B)"/>
+<text x="132" y="1057" class="s b" font-size="18" fill="#22252B" text-anchor="middle" data-w="50">yes</text>
+<path d="M360 1324V1353" fill="none" stroke="#22252B" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-22252B)"/>
+<path d="M190 1356H530L550 1388L530 1420H190L170 1388z" fill="#FFFFFF" stroke="#22252B" stroke-width="3" stroke-linejoin="round"/>
+<text x="360" y="1382" class="s b" font-size="18" fill="#22252B" text-anchor="middle" data-w="348">Reading it again: an old pattern</text>
+<text x="360" y="1406" class="s b" font-size="18" fill="#22252B" text-anchor="middle" data-w="348">in new words?</text>
+<path d="M552 1388H678V1278H643" fill="none" stroke="#A63D22" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-A63D22)"/>
+<text x="690" y="1358" class="s b" font-size="18" fill="#A63D22" data-w="110">yes, again</text>
+<path d="M360 1422V1451" fill="none" stroke="#22252B" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-22252B)"/>
+<text x="372" y="1442" class="s b" font-size="18" fill="#22252B" data-w="260">no</text>
+<rect x="80" y="1454" width="560" height="82" rx="9" fill="#DFF1EE" stroke="#0F6660" stroke-width="3"/>
+<text x="94" y="1481" class="s" font-size="18" fill="#22252B" data-w="536">Save both texts in a new private folder</text>
+<text x="94" y="1515" class="s b" font-size="18" fill="#0F6660" data-w="66">writes</text>
+<rect x="162" y="1494" width="232" height="30" rx="5" fill="#0F6660" stroke="#0F6660" stroke-width="2"/>
+<text x="278" y="1515" class="m" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="226">/tmp/insangibiyaz.*/</text>
+<path d="M360 1538V1567" fill="none" stroke="#22252B" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-22252B)"/>
+<rect x="80" y="1570" width="560" height="68" rx="9" fill="#F8F0D8" stroke="#7A5A0B" stroke-width="3"/>
+<text x="94" y="1597" class="m b" font-size="18" fill="#22252B" data-w="536">check.py skill &lt;original&gt; &lt;rewrite&gt;</text>
+<text x="94" y="1621" class="s" font-size="18" fill="#22252B" data-w="536">Compares numbers, units, links, quotes, cautions.</text>
+<rect x="716" y="1570" width="404" height="68" rx="9" fill="#ECEDEF" stroke="#5C6069" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="730" y="1597" class="s" font-size="18" fill="#22252B" data-w="380">Could not run: the report says</text>
+<text x="730" y="1621" class="s" font-size="18" fill="#22252B" data-w="380">“did not run”. No result is made up.</text>
+<path d="M642 1604H713" fill="none" stroke="#5C6069" stroke-width="3" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#ok-5C6069)"/>
+<path d="M360 1640V1669" fill="none" stroke="#22252B" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-22252B)"/>
+<path d="M190 1672H530L550 1704L530 1736H190L170 1704z" fill="#FFFFFF" stroke="#22252B" stroke-width="3" stroke-linejoin="round"/>
+<text x="360" y="1710" class="s b" font-size="18" fill="#22252B" text-anchor="middle" data-w="348">HATA, an error?</text>
+<path d="M550 1704H713" fill="none" stroke="#22252B" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-22252B)"/>
+<text x="631" y="1695" class="s b" font-size="18" fill="#22252B" text-anchor="middle" data-w="166">yes</text>
+<rect x="716" y="1670" width="404" height="68" rx="9" fill="#DFF1EE" stroke="#0F6660" stroke-width="3"/>
+<text x="730" y="1697" class="s" font-size="18" fill="#22252B" data-w="380">Fix it in a new file,</text>
+<text x="730" y="1721" class="s" font-size="18" fill="#22252B" data-w="380">then check again.</text>
+<path d="M1122 1704H1142V1552H450V1567" fill="none" stroke="#A63D22" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-A63D22)"/>
+<text x="1116" y="1543" class="s b" font-size="18" fill="#A63D22" text-anchor="end" data-w="80">again</text>
+<path d="M360 1738V1767" fill="none" stroke="#22252B" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-22252B)"/>
+<text x="372" y="1758" class="s b" font-size="18" fill="#22252B" data-w="260">no</text>
+<path d="M190 1770H530L550 1802L530 1834H190L170 1802z" fill="#FFFFFF" stroke="#22252B" stroke-width="3" stroke-linejoin="round"/>
+<text x="360" y="1808" class="s b" font-size="18" fill="#22252B" text-anchor="middle" data-w="348">UYARI, a warning?</text>
+<path d="M550 1802H713" fill="none" stroke="#22252B" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-22252B)"/>
+<text x="631" y="1793" class="s b" font-size="18" fill="#22252B" text-anchor="middle" data-w="166">yes</text>
+<rect x="716" y="1768" width="404" height="68" rx="9" fill="#DFF1EE" stroke="#0F6660" stroke-width="3"/>
+<text x="730" y="1795" class="s" font-size="18" fill="#22252B" data-w="380">Each one is read. If it is right, the text</text>
+<text x="730" y="1819" class="s" font-size="18" fill="#22252B" data-w="380">is fixed and checked again.</text>
+<path d="M360 1836V1865" fill="none" stroke="#22252B" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-22252B)"/>
+<text x="372" y="1856" class="s b" font-size="18" fill="#22252B" data-w="260">no, or read</text>
+<rect x="80" y="1868" width="560" height="140" rx="9" fill="#DFF1EE" stroke="#0F6660" stroke-width="3"/>
+<text x="94" y="1895" class="s" font-size="18" fill="#22252B" data-w="536">The answer, always in three parts</text>
+<text x="94" y="1919" class="s" font-size="18" fill="#22252B" data-w="536">1  A note that points to the report</text>
+<text x="94" y="1943" class="s" font-size="18" fill="#22252B" data-w="536">2  The text, ready to copy</text>
+<text x="94" y="1967" class="s" font-size="18" fill="#22252B" data-w="536">3  The report: changes, every deleted sentence word for</text>
+<text x="94" y="1991" class="s" font-size="18" fill="#22252B" data-w="536">    word, what was kept, the script&#x27;s own lines</text>
+<path d="M360 2010V2039" fill="none" stroke="#22252B" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-22252B)"/>
+<path d="M190 2042H530L550 2074L530 2106H190L170 2074z" fill="#FFFFFF" stroke="#22252B" stroke-width="3" stroke-linejoin="round"/>
+<text x="360" y="2068" class="s b" font-size="18" fill="#22252B" text-anchor="middle" data-w="348">Does the user want</text>
+<text x="360" y="2092" class="s b" font-size="18" fill="#22252B" text-anchor="middle" data-w="348">a deleted sentence back?</text>
+<path d="M550 2074H713" fill="none" stroke="#22252B" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-22252B)"/>
+<text x="631" y="2065" class="s b" font-size="18" fill="#22252B" text-anchor="middle" data-w="166">yes</text>
+<rect x="716" y="2040" width="404" height="68" rx="9" fill="#E6ECF8" stroke="#34508F" stroke-width="3"/>
+<text x="730" y="2067" class="s" font-size="18" fill="#22252B" data-w="380">It is in the report word for word, so</text>
+<text x="730" y="2091" class="s" font-size="18" fill="#22252B" data-w="380">the user puts it back or asks for it.</text>
+<path d="M360 2108V2137" fill="none" stroke="#22252B" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-22252B)"/>
+<text x="372" y="2128" class="s b" font-size="18" fill="#22252B" data-w="260">no</text>
+<path d="M906 2110V2156H426" fill="none" stroke="#22252B" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-22252B)"/>
+<rect x="298" y="2140" width="124" height="32" rx="16" fill="#22252B" stroke="none" stroke-width="0"/>
+<text x="360" y="2162" class="s b" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="110">end</text>
+<rect x="40" y="2220" width="364" height="136" rx="12" fill="#DFF1EE" stroke="#0F6660" stroke-width="3"/>
+<text x="58" y="2252" class="h b" font-size="21" fill="#22252B" data-w="330">Two names, one skill</text>
+<text x="58" y="2282" class="s" font-size="18" fill="#22252B" data-w="342">/insangibiyaz does the same job. If</text>
+<text x="58" y="2306" class="s" font-size="18" fill="#22252B" data-w="342">its folder is missing, the English</text>
+<text x="58" y="2330" class="s" font-size="18" fill="#22252B" data-w="342">name says so and stops.</text>
+<rect x="418" y="2220" width="364" height="136" rx="12" fill="#F8F0D8" stroke="#7A5A0B" stroke-width="3"/>
+<text x="436" y="2252" class="h b" font-size="21" fill="#22252B" data-w="330">TAMAM is not “right”</text>
+<text x="436" y="2282" class="s" font-size="18" fill="#22252B" data-w="342">It means that the script found no</text>
+<text x="436" y="2306" class="s" font-size="18" fill="#22252B" data-w="342">error. A change of meaning can</text>
+<text x="436" y="2330" class="s" font-size="18" fill="#22252B" data-w="342">pass, so the report needs a reader.</text>
+<rect x="796" y="2220" width="364" height="136" rx="12" fill="#ECEDEF" stroke="#5C6069" stroke-width="3"/>
+<text x="814" y="2252" class="h b" font-size="21" fill="#22252B" data-w="330">What stays on the disk</text>
+<text x="814" y="2282" class="s" font-size="18" fill="#22252B" data-w="342">The files under /tmp are not deleted</text>
+<text x="814" y="2306" class="s" font-size="18" fill="#22252B" data-w="342">automatically. The user&#x27;s own file</text>
+<text x="814" y="2330" class="s" font-size="18" fill="#22252B" data-w="342">is not changed.</text>
+<rect x="56" y="2384" width="1088" height="2" rx="0" fill="#D8D2C6" stroke="none" stroke-width="0"/>
+<text x="600" y="2416" class="s" font-size="17" fill="#5C6069" text-anchor="middle" data-w="1088">© 2027 Serhat Kucukler (serhatkucukler) · CC BY 4.0 · github.com/serhatkucukler/soundlikehuman-humanizer</text>
+</svg>
