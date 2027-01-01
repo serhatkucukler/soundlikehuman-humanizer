@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 940" width="1200" height="940" role="img" aria-labelledby="t d">
+<title id="t">The filler goes, the facts stay.</title>
+<desc id="d">Two pages side by side. The left page, Before, holds an invented product update. Five numbered passages are struck through: an opening about today&#x27;s fast-paced world, the words We&#x27;re thrilled to announce that, a sentence that claims a whole new way of thinking about notes, a tail about commitment to transparency, and the closing line about the best tool. The right page, After, keeps the rest at the same height: version 2.4 is here, the search test with about 0.3 seconds, and the warning that offline mode may still drop changes. Each deleted passage leaves an empty dashed slot with its number. A line below says that deleted words are in the report and that underlined words are kept.</desc>
+<style>
+.s { font-family: -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+.h { font-family: Georgia, 'Times New Roman', serif; }
+.m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace; }
+.b { font-weight: 700; }
+</style>
+<defs></defs>
+<rect width="1200" height="940" rx="18" fill="#F6F4EF"/>
+<text x="56" y="88" class="h b" font-size="46" fill="#22252B" data-w="1088">The filler goes, the facts stay.</text>
+<text x="56" y="130" class="s" font-size="23" fill="#5C6069" data-w="1088">An invented product update, shortened, before and after one run.</text>
+<rect x="56" y="168" width="524" height="628" rx="8" fill="#FFFFFF" stroke="#D8D2C6" stroke-width="3"/>
+<text x="80" y="208" class="h b" font-size="26" fill="#5C6069" data-w="300">Before</text>
+<rect x="620" y="168" width="524" height="628" rx="8" fill="#FFFFFF" stroke="#0F6660" stroke-width="3"/>
+<text x="644" y="208" class="h b" font-size="26" fill="#0F6660" data-w="300">After</text>
+<text x="116" y="270" class="s" font-size="20" fill="#22252B" data-w="450"><tspan fill="#A63D22" text-decoration="line-through">In today&#x27;s fast-paced world, staying</tspan></text>
+<text x="116" y="298" class="s" font-size="20" fill="#22252B" data-w="450"><tspan fill="#A63D22" text-decoration="line-through">organized has never been more important.</tspan></text>
+<circle cx="86" cy="264" r="19" fill="#22252B" stroke="none" stroke-width="0"/>
+<text x="86" y="271" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">1</text>
+<rect x="680" y="250" width="440" height="54" rx="6" fill="none" stroke="#8D8A83" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="900" y="284" class="s" font-size="18" fill="#5C6069" text-anchor="middle" data-w="200">deleted (1)</text>
+<text x="116" y="344" class="s" font-size="20" fill="#22252B" data-w="450"><tspan fill="#A63D22" text-decoration="line-through">We&#x27;re thrilled to announce that</tspan></text>
+<circle cx="86" cy="338" r="19" fill="#22252B" stroke="none" stroke-width="0"/>
+<text x="86" y="345" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">2</text>
+<rect x="680" y="324" width="440" height="30" rx="6" fill="none" stroke="#8D8A83" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="900" y="346" class="s" font-size="18" fill="#5C6069" text-anchor="middle" data-w="200">deleted (2)</text>
+<text x="116" y="380" class="s" font-size="20" fill="#22252B" data-w="450"><tspan>version 2.4 of our notes app is here.</tspan></text>
+<text x="680" y="380" class="s" font-size="20" fill="#22252B" data-w="450"><tspan>Version 2.4 of our notes app is here.</tspan></text>
+<text x="116" y="426" class="s" font-size="20" fill="#22252B" data-w="450"><tspan fill="#A63D22" text-decoration="line-through">This isn&#x27;t just an update, it&#x27;s a whole</tspan></text>
+<text x="116" y="454" class="s" font-size="20" fill="#22252B" data-w="450"><tspan fill="#A63D22" text-decoration="line-through">new way of thinking about notes.</tspan></text>
+<circle cx="86" cy="420" r="19" fill="#22252B" stroke="none" stroke-width="0"/>
+<text x="86" y="427" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">3</text>
+<rect x="680" y="406" width="440" height="54" rx="6" fill="none" stroke="#8D8A83" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="900" y="440" class="s" font-size="18" fill="#5C6069" text-anchor="middle" data-w="200">deleted (3)</text>
+<text x="116" y="500" class="s" font-size="20" fill="#22252B" data-w="450"><tspan>Search is now faster: in our own tests, a</tspan></text>
+<text x="116" y="528" class="s" font-size="20" fill="#22252B" data-w="450"><tspan>query over 10,000 notes took </tspan></text>
+<text x="116" y="556" class="s" font-size="20" fill="#22252B" data-w="450"><tspan fill="#0F6660" text-decoration="underline" font-weight="700">about 0.3 seconds</tspan><tspan>, down from 1.1.</tspan></text>
+<text x="680" y="500" class="s" font-size="20" fill="#22252B" data-w="450"><tspan>Search is now faster: in our own tests, a</tspan></text>
+<text x="680" y="528" class="s" font-size="20" fill="#22252B" data-w="450"><tspan>query over 10,000 notes took </tspan></text>
+<text x="680" y="556" class="s" font-size="20" fill="#22252B" data-w="450"><tspan fill="#0F6660" text-decoration="underline" font-weight="700">about 0.3 seconds</tspan><tspan>, down from 1.1.</tspan></text>
+<text x="116" y="602" class="s" font-size="20" fill="#22252B" data-w="450"><tspan>Offline mode </tspan><tspan fill="#0F6660" text-decoration="underline" font-weight="700">may still drop changes</tspan><tspan> if</tspan></text>
+<text x="116" y="630" class="s" font-size="20" fill="#22252B" data-w="450"><tspan>you edit the same note on two devices,</tspan></text>
+<text x="680" y="602" class="s" font-size="20" fill="#22252B" data-w="450"><tspan>Offline mode </tspan><tspan fill="#0F6660" text-decoration="underline" font-weight="700">may still drop changes</tspan><tspan> if</tspan></text>
+<text x="680" y="630" class="s" font-size="20" fill="#22252B" data-w="450"><tspan>you edit the same note on two devices.</tspan></text>
+<text x="116" y="662" class="s" font-size="20" fill="#22252B" data-w="450"><tspan fill="#A63D22" text-decoration="line-through">underscoring our ongoing commitment to</tspan></text>
+<text x="116" y="690" class="s" font-size="20" fill="#22252B" data-w="450"><tspan fill="#A63D22" text-decoration="line-through">transparency.</tspan></text>
+<circle cx="86" cy="656" r="19" fill="#22252B" stroke="none" stroke-width="0"/>
+<text x="86" y="663" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">4</text>
+<rect x="680" y="642" width="440" height="54" rx="6" fill="none" stroke="#8D8A83" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="900" y="676" class="s" font-size="18" fill="#5C6069" text-anchor="middle" data-w="200">deleted (4)</text>
+<text x="116" y="736" class="s" font-size="20" fill="#22252B" data-w="450"><tspan fill="#A63D22" text-decoration="line-through">Ultimately, the best tool is the one you</tspan></text>
+<text x="116" y="764" class="s" font-size="20" fill="#22252B" data-w="450"><tspan fill="#A63D22" text-decoration="line-through">actually use.</tspan></text>
+<circle cx="86" cy="730" r="19" fill="#22252B" stroke="none" stroke-width="0"/>
+<text x="86" y="737" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">5</text>
+<rect x="680" y="716" width="440" height="54" rx="6" fill="none" stroke="#8D8A83" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="900" y="750" class="s" font-size="18" fill="#5C6069" text-anchor="middle" data-w="200">deleted (5)</text>
+<text x="56" y="846" class="s" font-size="20" fill="#22252B" data-w="540"><tspan fill="#A63D22" text-decoration="line-through">Struck through</tspan><tspan>: deleted, and shown in the report</tspan></text>
+<text x="620" y="846" class="s" font-size="20" fill="#22252B" data-w="524"><tspan fill="#0F6660" text-decoration="underline" font-weight="700">Underlined</tspan><tspan>: a number and a caution, both kept</tspan></text>
+<rect x="56" y="888" width="1088" height="2" rx="0" fill="#D8D2C6" stroke="none" stroke-width="0"/>
+<text x="600" y="920" class="s" font-size="17" fill="#5C6069" text-anchor="middle" data-w="1088">© 2027 Serhat Kucukler (serhatkucukler) · CC BY 4.0 · github.com/serhatkucukler/soundlikehuman-humanizer</text>
+</svg>

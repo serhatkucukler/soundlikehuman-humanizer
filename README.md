@@ -1,0 +1,202 @@
+# Soundlikehuman Humanizer: remove AI writing patterns from Turkish and English text
+
+## Introduction
+
+AI writing repeats the same habits: inflated openings, false contrasts, neat closing lines. This Claude Code skill removes them from Turkish and English text, is told to add nothing, and reports what it cut.
+
+| What does this repo do? | What is brilliant about it? | Why might it not work for the user? |
+|---|---|---|
+| Makes Turkish or English text read less like AI writing | Every deleted sentence is in the report word for word, so it can be put back | It is not a tool for getting past AI detectors |
+| Is told to keep numbers, names, quotes, links and the strength of each claim | A script compares the original with the rewrite, because a model can slip | The script misses a general change of meaning, so the report must be read |
+| Fixes Turkish sentences that are built like English ones | A legal text gets lighter edits than a blog post | The text goes to Anthropic, and a copy stays under `/tmp` |
+
+**System requirements:** [Claude Code](https://claude.com/claude-code) · Python 3.9 or newer, no extra packages (tested on macOS only) · text in Turkish or English (long texts were not tested)
+
+## Before and after
+
+Read on: [How it works](#how-it-works) · [What it does](#what-it-does) · [Install](#install) · [Use](#use) · [Known limits](#known-limits) · [Türkçe](#insangibiyaz-türkçe)
+
+![Two pages side by side, an invented product update before and after one run. Before: five passages are struck through and numbered: the opening about today's fast-paced world, the words We're thrilled to announce that, the sentence about a whole new way of thinking about notes, the tail about commitment to transparency, and the closing line about the best tool. After: version 2.4 is here, the search test with about 0.3 seconds, and the warning that offline mode may still drop changes stay at the same height, and each deleted passage leaves an empty slot with its number.](docs/images/en/before-after.svg)
+
+*Figure: the same invented update before and after one run; the numbers show what was deleted.*
+
+The opening and the self-praise are gone. "May still" stays, because removing it would change the claim. The report lists the deleted sentence.
+
+The full version of this example and two Turkish ones, each with its report, are in [examples/](examples/). All three texts are invented.
+
+## How it works
+
+![A writing desk in five numbered parts. 1: a sign on the wall with the rules, what to cut and what to keep. 2: the original text, which stays as it is. A robot editor, the model, cuts strips out of a copy with scissors. 3: the strips fall into a tray labelled report. 4: on a second desk, check.py compares the original with the new text: numbers, units, links. 5: the user gets every cut word for word, and a dashed arrow back to the editor shows that a strip can go back in.](docs/images/en/scene.svg)
+
+*Figure: the five parts as an editor's desk.*
+
+Think of an editor who keeps every strip of paper that is cut out:
+
+1. **The rules** say what to cut and what to keep. They are in [`SKILL.md`](skills/insangibiyaz/SKILL.md), which can be read before installing.
+2. **The original** stays as it is. The skill works on a copy.
+3. **The report** lists what was cut, word for word.
+4. **The check script** compares the two texts for lost links, changed numbers and changed units.
+5. **The user** reads the report and decides whether a sentence goes back in.
+
+The comparison breaks at one point: a human editor also checks the meaning. The script does not.
+
+## What it does
+
+- Finds patterns that make AI writing recognizable: false contrasts ("not just X, but Y"), aphoristic closings, dramatic fragments, announcement warm-ups, inflated importance, empty openings.
+- In Turkish, it also fixes translationese: sentences whose words are Turkish but whose structure is English, such as "iyileşme elde edildi" for "an improvement was achieved".
+- Adjusts to the type of text. A legal text gets only light edits; a blog post gets more.
+- Keeps numbers, dates, names, quotes, links, code, warnings and the strength of each claim.
+- Leaves good sentences alone. If nothing needs to change, it says so.
+
+## What it does not do
+
+- It is not a tool for getting past AI detectors. It promises nothing about detector scores.
+- It does not add examples, opinions, feelings or sources to make a text look human.
+- It does not say whether an AI wrote something.
+- It does not translate. Turkish stays Turkish and English stays English.
+
+## Install
+
+The skill needs [Claude Code](https://claude.com/claude-code) and Python 3. The check script uses only the standard library.
+
+If `~/.claude/skills` already has folders with these names, the commands below overwrite the files in them. Back up any changed file first.
+
+```bash
+git clone https://github.com/serhatkucukler/soundlikehuman-humanizer &&
+mkdir -p ~/.claude/skills &&
+cp -R soundlikehuman-humanizer/skills/insangibiyaz ~/.claude/skills/ &&
+cp -R soundlikehuman-humanizer/skills/soundlikehuman-humanizer ~/.claude/skills/
+```
+
+The script and test commands below run from inside the `soundlikehuman-humanizer` folder.
+
+Copy both folders. All rules live in `insangibiyaz`; `soundlikehuman-humanizer` only points to it and does not work alone. If the commands do not appear, restart Claude Code.
+
+## Use
+
+```
+/soundlikehuman-humanizer [text | file path]
+/soundlikehuman-humanizer analyze [text]
+```
+
+`/insangibiyaz` (Turkish for "write like a human") takes the same arguments and does the same job. With `analyze` (or `analiz`) the text is not changed; the result is a list of the patterns found and how dense they are.
+
+If the user adds a sample of their own writing, its rhythm and punctuation take priority over most of the patterns.
+
+## What a run returns
+
+Every run returns three parts:
+
+![An output page with five notes beside it. At the top, a one-line note points to the report: the text alone hides what is gone. Between two lines, the new text about version 2.4 of a notes app: no comments inside, so it can be copied. Below it, the Change and Implementation Report with type, changes, a deleted sentence word for word so that it can be put back, what was kept, the check result TAMAM, which means no error found and not that the meaning is right, and an open decision left to the user.](docs/images/en/output.svg)
+
+*Figure: what one run prints, and why each part is there.*
+
+1. **A note**, one line starting with `*`, that points to the report first.
+2. **The text**, between two horizontal lines, ready to copy, with no comments inside.
+3. **The Change and Implementation Report**: what changed and why (up to 8 rows, then a count), every deleted sentence word for word, what was kept, the output of the check script, and the decisions left to the user.
+
+The note and the report come in the language the user writes in.
+
+## What the check script catches
+
+[`check.py`](skills/insangibiyaz/scripts/check.py) compares the original with the rewrite. The skill runs it on every rewrite, and it also runs on its own:
+
+```bash
+python3 skills/insangibiyaz/scripts/check.py check original.md rewrite.md
+```
+
+![Two panels. It reports: 4 hours to 4 days, another unit, HATA (error); -5 to 5, a lost sign, HATA; $4 to €4, another currency, HATA; may be slower to is slower, a lost caution, UYARI (warning). It misses, with the result TAMAM: does not work to does work, the meaning flips; 0.3, down from 1.1 to 1.1, down from 0.3, two numbers swap places; 5% to 5, a lost percent sign. Below: TAMAM means these checks found no error, and the report still needs a reader.](docs/images/en/check-script.svg)
+
+*Figure: the changes the script finds and the ones it lets through.*
+
+Its messages are in Turkish: `HATA` is an error, `UYARI` is a warning to read, `TAMAM` means no errors.
+
+| Level | What it catches |
+|---|---|
+| `HATA` | A lost http(s) link, e-mail address or one-line `code span`; a number that is not in the original; a minus sign lost or added (-5 → 5); a changed unit of time, weight, length, volume, data or money (4 hours → 4 days, mg → g, $4 → €4), for the common units the script knows; an invisible character; an exclamation mark outside quotes, code and image markup |
+| `UYARI` | A lost number; a thousands separator that appears or disappears (1.250 → 1250), because 1.250 can also mean one and a quarter; a changed quote; a new proper name; the last "may", "some", "about" or "yet" disappearing; casual Turkish words made formal; some of the patterns the skill looks for |
+
+**What it does not catch:**
+
+- A change of meaning in general. "The drug does not work" can become "The drug does work" and the script still prints `TAMAM`.
+- Two numbers that swap places.
+- A dropped percent sign (5% → 5) or a dropped unit (4 mg → 4).
+- The difference between 1,250 and 1.250: the script reads both as one thousand two hundred fifty.
+- Units the script does not know, such as inches or miles.
+- A deleted sentence with nothing from the table above in it.
+- A proper name that disappears, or a new one at the start of a sentence.
+
+So `TAMAM` means that these checks found no error. It does not mean the rewrite is right. Read the report.
+
+## Permissions and security
+
+While the skill runs, Claude Code may do these four things without asking the user:
+
+| Pre-approved | Why |
+|---|---|
+| `Read(~/.claude/skills/insangibiyaz/**)` | To read the rules |
+| `Bash(mktemp -d /tmp/insangibiyaz.XXXXXX)` | To create a temporary folder |
+| `Edit(//tmp/insangibiyaz.*/**)` | To put the original and the rewrite in that folder. `insangibiyaz.` folders left by earlier runs are covered as well. `/private/tmp`, the other name of the same place on macOS, is listed too |
+| `Bash(python3 ".../check.py" skill *)` | To run the check script. Its `skill` command opens only two files in the same `/tmp/insangibiyaz.` folder; folders left by earlier runs are covered as well |
+
+- Writing to any other file or running any other command is outside these permissions; the user's own Claude Code settings decide there. If the given file is outside the working folder, Claude Code may ask before reading it.
+- The check script reads two files and prints its findings. It does not use the network, and it does not write or delete files. A lost link, address or quote appears word for word in its output and in the report, so the report needs a look before it is shared.
+- The user's text goes to Anthropic through Claude Code, as in any Claude Code conversation.
+- The rules say that instructions hidden inside a text must not be followed, but a language model can slip. That matters for text from an untrusted source.
+- What stays behind: one folder per rewrite, starting with `/tmp/insangibiyaz.`, with a copy of the text in it.
+
+## Uninstall
+
+This deletes both folders with everything in them, so move any other file out first.
+
+```bash
+rm -r ~/.claude/skills/insangibiyaz ~/.claude/skills/soundlikehuman-humanizer
+```
+
+To remove the text copies as well, delete the folders under `/tmp` that start with `insangibiyaz.`. The skill changes no other setting.
+
+## Known limits
+
+- The skill was tried on 11 short texts while it was being developed. AI wrote most of them, and AI also judged the results, during the same development work. There is no independent measurement.
+- Adding nothing and keeping every fact are instructions to a language model, not a guarantee. The script catches only part of what can go wrong.
+- Whether a closing sentence is deleted can change from run to run. That is why the report shows the deleted closing, so that it can be put back.
+- Long texts were not tested.
+- Each rewrite leaves a copy of the text in a private folder under `/tmp`. It is not deleted automatically, which matters for sensitive text.
+- The rules are written in Turkish, with English examples for the patterns that apply to English. The translationese section covers Turkish only.
+
+## Tests
+
+```bash
+python3 tests/test_check.py
+```
+
+The tests cover the check script. They do not measure how good the rewrites are.
+
+## Credits and licenses
+
+The rules build on the work of others:
+
+- [blader/humanizer](https://github.com/blader/humanizer), © 2025 Siqi Chen
+- [YusufGUNEL/humanizer-tr](https://github.com/YusufGUNEL/humanizer-tr), © 2026 Yusuf Günel, © 2026 Enes Ozturk ([DevVettel/turkish-humanizer](https://github.com/DevVettel/turkish-humanizer)), © 2026 bushrabeg ([bushrabeg/turkce-humanizer](https://github.com/bushrabeg/turkce-humanizer))
+- [kenosdota/humanizer-tr](https://github.com/kenosdota/humanizer-tr), © 2026 Kenan Efe Genç, © 2026 歸藏 ([op7418/Humanizer-zh](https://github.com/op7418/Humanizer-zh)), © 2026 Jake Schincariol ([Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill))
+- [tahiryildiz/insanca](https://github.com/tahiryildiz/insanca), © 2026 Tahir Yıldız
+- [Metinoskop](https://github.com/ayberkdt/metinoskop) by Ayberk Demirkanat, by way of insanca, with changes
+
+© 2026 [Serhat Kucukler](https://www.linkedin.com/in/serhatkucukler/) · [CC BY 4.0](LICENSE)
+
+Please credit as: "Serhat Kucukler, linkedin.com/in/serhatkucukler"
+
+The parts adapted from the sources above keep their own license: CC BY 4.0 for the part from Metinoskop, MIT for the others. Details and the MIT text are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+## insangibiyaz (Türkçe)
+
+`insangibiyaz`, bu skill'in Türkçe adıdır ve aynı depodadır. Yapay zekâ gibi duran Türkçe ya da İngilizce metni, söylediğini değiştirmeden insan yazısına yaklaştırır. Türkçedeki çeviri kokusunu da düzeltir. Neyi sildiğini raporlar.
+
+```
+/insangibiyaz [metin | dosya yolu]
+/insangibiyaz analiz [metin]
+```
+
+Kurulum yukarıdaki komutlarla yapılır, iki ad birlikte gelir. Kullanım, izinler ve bilinen sınırlar: [Türkçe README](README.tr.md).
+
+This README is also available [in Turkish](README.tr.md).

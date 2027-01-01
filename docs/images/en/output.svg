@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 852" width="1200" height="852" role="img" aria-labelledby="t d">
+<title id="t">The text comes with its report.</title>
+<desc id="d">An annotated output page. At the top, a one-line note points to the report. Between two divider lines stands the new text about version 2.4 of a notes app. Below it, the Change and Implementation Report lists the type, a change, a deleted sentence, what was kept, the check script result TAMAM and a decision left to the user. Five notes beside the page explain why each part is there: the text alone hides what is gone; the text has no comments inside, so it can be copied; a deleted sentence is shown word for word, so it can be put back; TAMAM means no error found, not that the meaning is right; open decisions stay with the user.</desc>
+<style>
+.s { font-family: -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+.h { font-family: Georgia, 'Times New Roman', serif; }
+.m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace; }
+.b { font-weight: 700; }
+</style>
+<defs><marker id="ok-22252B" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#22252B"/></marker></defs>
+<rect width="1200" height="852" rx="18" fill="#F6F4EF"/>
+<text x="56" y="88" class="h b" font-size="46" fill="#22252B" data-w="1088">The text comes with its report.</text>
+<text x="56" y="130" class="s" font-size="23" fill="#5C6069" data-w="1088">One run returns three parts in this order. Shortened, from the invented example.</text>
+<rect x="56" y="168" width="660" height="600" rx="8" fill="#FFFFFF" stroke="#D8D2C6" stroke-width="3"/>
+<text x="84" y="208" class="s" font-size="19" fill="#5C6069" data-w="604">* Read the &quot;Change and Implementation Report&quot; at the</text>
+<text x="84" y="233" class="s" font-size="19" fill="#5C6069" data-w="604">end first: what changed, what was deleted ...</text>
+<path d="M84 256L688 256" stroke="#8D8A83" stroke-width="2" stroke-linecap="round" fill="none"/>
+<text x="84" y="292" class="s" font-size="20" fill="#22252B" data-w="604">Version 2.4 of our notes app is here.</text>
+<text x="84" y="319" class="s" font-size="20" fill="#22252B" data-w="604">Search is now faster: in our own tests, a query over</text>
+<text x="84" y="346" class="s" font-size="20" fill="#22252B" data-w="604">10,000 notes took about 0.3 seconds, down from 1.1. ...</text>
+<path d="M84 372L688 372" stroke="#8D8A83" stroke-width="2" stroke-linecap="round" fill="none"/>
+<text x="84" y="414" class="h b" font-size="26" fill="#22252B" data-w="604">Change and Implementation Report</text>
+<text x="84" y="454" class="s b" font-size="19" fill="#22252B" data-w="110">Type</text>
+<text x="204" y="454" class="s" font-size="19" fill="#22252B" data-w="484">Blog, social media</text>
+<text x="84" y="496" class="s b" font-size="19" fill="#22252B" data-w="110">Changes</text>
+<text x="204" y="496" class="s" font-size="19" fill="#22252B" data-w="484">&quot;We&#x27;re thrilled to announce that version 2.4 ...&quot;</text>
+<text x="204" y="521" class="s" font-size="19" fill="#22252B" data-w="484">became &quot;Version 2.4 ...&quot;</text>
+<text x="84" y="564" class="s b" font-size="19" fill="#A63D22" data-w="110">Deleted</text>
+<text x="204" y="564" class="s" font-size="19" fill="#A63D22" data-w="484">&quot;Ultimately, the best tool is the one you</text>
+<text x="204" y="589" class="s" font-size="19" fill="#A63D22" data-w="484">actually use.&quot; ...</text>
+<text x="84" y="632" class="s b" font-size="19" fill="#0F6660" data-w="110">Kept</text>
+<text x="204" y="632" class="s" font-size="19" fill="#0F6660" data-w="484">2.4, 10,000, 0.3 and 1.1, &quot;about&quot;, &quot;may still&quot; ...</text>
+<text x="84" y="674" class="s b" font-size="19" fill="#22252B" data-w="110">Check</text>
+<rect x="200" y="652" width="96" height="30" rx="6" fill="#E6E2D9" stroke="none" stroke-width="0"/>
+<text x="248" y="674" class="m b" font-size="18" fill="#22252B" text-anchor="middle" data-w="84">TAMAM</text>
+<text x="84" y="716" class="s b" font-size="19" fill="#22252B" data-w="110">Your call</text>
+<text x="204" y="716" class="s" font-size="19" fill="#22252B" data-w="484">The whole last paragraph is gone. ...</text>
+<rect x="806" y="168" width="338" height="115" rx="10" fill="#FFFFFF" stroke="#22252B" stroke-width="2"/>
+<circle cx="806" cy="225.5" r="19" fill="#22252B" stroke="none" stroke-width="0"/>
+<text x="806" y="232.5" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">1</text>
+<text x="838" y="206" class="s" font-size="20" fill="#22252B" data-w="292">The text alone hides</text>
+<text x="838" y="233" class="s" font-size="20" fill="#22252B" data-w="292">what is gone, so the</text>
+<text x="838" y="260" class="s" font-size="20" fill="#22252B" data-w="292">report is named first.</text>
+<path d="M784 225.5C760 225.5 756 214 724 214" fill="none" stroke="#22252B" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-22252B)"/>
+<rect x="806" y="303" width="338" height="88" rx="10" fill="#FFFFFF" stroke="#22252B" stroke-width="2"/>
+<circle cx="806" cy="347" r="19" fill="#22252B" stroke="none" stroke-width="0"/>
+<text x="806" y="354" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">2</text>
+<text x="838" y="341" class="s" font-size="20" fill="#22252B" data-w="292">No comments inside, so</text>
+<text x="838" y="368" class="s" font-size="20" fill="#22252B" data-w="292">it can be copied as it is.</text>
+<path d="M784 347C760 347 756 312 724 312" fill="none" stroke="#22252B" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-22252B)"/>
+<rect x="806" y="411" width="338" height="88" rx="10" fill="#FFFFFF" stroke="#22252B" stroke-width="2"/>
+<circle cx="806" cy="455" r="19" fill="#22252B" stroke="none" stroke-width="0"/>
+<text x="806" y="462" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">3</text>
+<text x="838" y="449" class="s" font-size="20" fill="#22252B" data-w="292">Word for word, so the</text>
+<text x="838" y="476" class="s" font-size="20" fill="#22252B" data-w="292">sentence can be put back.</text>
+<path d="M784 455C760 455 756 571 724 571" fill="none" stroke="#22252B" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-22252B)"/>
+<rect x="806" y="519" width="338" height="88" rx="10" fill="#FFFFFF" stroke="#22252B" stroke-width="2"/>
+<circle cx="806" cy="563" r="19" fill="#22252B" stroke="none" stroke-width="0"/>
+<text x="806" y="570" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">4</text>
+<text x="838" y="557" class="s" font-size="20" fill="#22252B" data-w="292">No error found. It does not</text>
+<text x="838" y="584" class="s" font-size="20" fill="#22252B" data-w="292">say the meaning is right.</text>
+<path d="M784 563C760 563 756 668 724 668" fill="none" stroke="#22252B" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-22252B)"/>
+<rect x="806" y="627" width="338" height="88" rx="10" fill="#FFFFFF" stroke="#22252B" stroke-width="2"/>
+<circle cx="806" cy="671" r="19" fill="#22252B" stroke="none" stroke-width="0"/>
+<text x="806" y="678" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">5</text>
+<text x="838" y="665" class="s" font-size="20" fill="#22252B" data-w="292">Open decisions stay</text>
+<text x="838" y="692" class="s" font-size="20" fill="#22252B" data-w="292">with the user.</text>
+<path d="M784 671C760 671 756 710 724 710" fill="none" stroke="#22252B" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-22252B)"/>
+<rect x="56" y="800" width="1088" height="2" rx="0" fill="#D8D2C6" stroke="none" stroke-width="0"/>
+<text x="600" y="832" class="s" font-size="17" fill="#5C6069" text-anchor="middle" data-w="1088">© 2027 Serhat Kucukler (serhatkucukler) · CC BY 4.0 · github.com/serhatkucukler/soundlikehuman-humanizer</text>
+</svg>

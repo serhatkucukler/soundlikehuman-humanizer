@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 882" width="1200" height="882" role="img" aria-labelledby="t d">
+<title id="t">What the editor cuts goes into the report.</title>
+<desc id="d">A writing desk in five numbered parts. 1: a sign on the wall holds the rules. 2: the original text lies on the desk and stays as it is. A robot editor with scissors cuts strips out of a copy. 3: the strips fall into a tray labelled report, not into a bin. 4: on a second desk, a device labelled check.py compares the original with the new text: numbers, units, links. 5: a person, the user, gets the report and can have a strip put back, shown by a dashed arrow that returns to the editor.</desc>
+<style>
+.s { font-family: -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+.h { font-family: Georgia, 'Times New Roman', serif; }
+.m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace; }
+.b { font-weight: 700; }
+</style>
+<defs><marker id="ok-0F6660" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0F6660"/></marker><marker id="ok-22252B" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#22252B"/></marker><marker id="ok-34508F" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#34508F"/></marker><marker id="ok-A63D22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#A63D22"/></marker></defs>
+<rect width="1200" height="882" rx="18" fill="#F6F4EF"/>
+<text x="56" y="88" class="h b" font-size="46" fill="#22252B" data-w="1088">What the editor cuts goes into the report.</text>
+<text x="56" y="130" class="s" font-size="23" fill="#5C6069" data-w="1088">A separate check compares the two texts, and the user has the last word.</text>
+<rect x="56" y="706" width="1088" height="4" rx="2" fill="#8D8A83" stroke="none" stroke-width="0"/>
+<path d="M260 172L260 196" stroke="#8D8A83" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M422 172L422 196" stroke="#8D8A83" stroke-width="4" stroke-linecap="round" fill="none"/>
+<rect x="226" y="196" width="230" height="106" rx="8" fill="#FFFFFF" stroke="#22252B" stroke-width="3"/>
+<text x="341" y="230" class="m b" font-size="21" fill="#22252B" text-anchor="middle" data-w="206">the rules</text>
+<text x="341" y="260" class="h" font-size="19" fill="#22252B" text-anchor="middle" data-w="194">what to cut,</text>
+<text x="341" y="285" class="h" font-size="19" fill="#22252B" text-anchor="middle" data-w="194">what to keep</text>
+<circle cx="226" cy="196" r="19" fill="#22252B" stroke="none" stroke-width="0"/>
+<text x="226" y="203" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">1</text>
+<path d="M327 610L327 656" stroke="#5C6069" stroke-width="12" stroke-linecap="round" fill="none"/>
+<path d="M355 610L355 656" stroke="#5C6069" stroke-width="12" stroke-linecap="round" fill="none"/>
+<rect x="309" y="532" width="64" height="82" rx="12" fill="#0F6660" stroke="none" stroke-width="0"/>
+<rect x="324" y="550" width="34" height="22" rx="5" fill="#DFF1EE" stroke="none" stroke-width="0"/>
+<path d="M371 546L413 500" stroke="#0F6660" stroke-width="12" stroke-linecap="round" fill="none"/>
+<path d="M311 546L265 554" stroke="#0F6660" stroke-width="12" stroke-linecap="round" fill="none"/>
+<path d="M341 466L341 452" stroke="#0F6660" stroke-width="5" stroke-linecap="round" fill="none"/>
+<circle cx="341" cy="448" r="7" fill="#0F6660" stroke="none" stroke-width="0"/>
+<rect x="305" y="466" width="72" height="56" rx="14" fill="#DFF1EE" stroke="#0F6660" stroke-width="4"/>
+<circle cx="327" cy="492" r="7" fill="#0F6660" stroke="none" stroke-width="0"/>
+<circle cx="355" cy="492" r="7" fill="#0F6660" stroke="none" stroke-width="0"/>
+<rect x="118" y="574" width="456" height="100" rx="0" fill="#E6E2D9" stroke="#8D8A83" stroke-width="2"/>
+<path d="M341 304V382" fill="none" stroke="#22252B" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-22252B)"/>
+<text x="341" y="410" class="s b" font-size="20" fill="#0F6660" text-anchor="middle" data-w="200">the model edits</text>
+<path d="M118 574L118 700" stroke="#8D8A83" stroke-width="12" stroke-linecap="round" fill="none"/>
+<path d="M574 574L574 700" stroke="#8D8A83" stroke-width="12" stroke-linecap="round" fill="none"/>
+<rect x="96" y="560" width="500" height="20" rx="6" fill="#8D8A83" stroke="none" stroke-width="0"/>
+<g transform="rotate(0 178 496)">
+<rect x="130" y="434" width="96" height="124" rx="5" fill="#FFFFFF" stroke="#8D8A83" stroke-width="3"/>
+<path d="M140 449L216 449" stroke="#8D8A83" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M140 460L205 460" stroke="#8D8A83" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M140 471L216 471" stroke="#8D8A83" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M140 482L205 482" stroke="#8D8A83" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M140 493L216 493" stroke="#8D8A83" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M140 504L205 504" stroke="#8D8A83" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M140 515L216 515" stroke="#8D8A83" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M140 526L205 526" stroke="#8D8A83" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M140 537L216 537" stroke="#8D8A83" stroke-width="4" stroke-linecap="round" fill="none"/>
+</g>
+<text x="178" y="420" class="s" font-size="20" fill="#22252B" text-anchor="middle" data-w="130">original</text>
+<circle cx="124" cy="436" r="19" fill="#22252B" stroke="none" stroke-width="0"/>
+<text x="124" y="443" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">2</text>
+<g transform="rotate(0 524 459)">
+<rect x="476" y="434" width="96" height="50" rx="5" fill="#FFFFFF" stroke="#0F6660" stroke-width="3"/>
+<path d="M486 449L562 449" stroke="#0F6660" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M486 460L551 460" stroke="#0F6660" stroke-width="4" stroke-linecap="round" fill="none"/>
+</g>
+<g transform="rotate(0 524 534)">
+<rect x="476" y="510" width="96" height="48" rx="5" fill="#FFFFFF" stroke="#0F6660" stroke-width="3"/>
+<path d="M486 525L562 525" stroke="#0F6660" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M486 536L551 536" stroke="#0F6660" stroke-width="4" stroke-linecap="round" fill="none"/>
+</g>
+<path d="M474 489L430 507" stroke="#22252B" stroke-width="5" stroke-linecap="round" fill="none"/>
+<circle cx="420" cy="511" r="9" fill="none" stroke="#22252B" stroke-width="5"/>
+<path d="M474 507L430 489" stroke="#22252B" stroke-width="5" stroke-linecap="round" fill="none"/>
+<circle cx="420" cy="485" r="9" fill="none" stroke="#22252B" stroke-width="5"/>
+<path d="M584 497C650 500 674 540 676 608" fill="none" stroke="#A63D22" stroke-width="3" stroke-linejoin="round" stroke-dasharray="7 7" marker-end="url(#ok-A63D22)"/>
+<g transform="rotate(14 629 505)">
+<rect x="596" y="496" width="66" height="18" rx="3" fill="#FBE8E2" stroke="#A63D22" stroke-width="2"/>
+<path d="M605 505L653 505" stroke="#A63D22" stroke-width="4" stroke-linecap="round" fill="none"/>
+</g>
+<g transform="rotate(52 667 557)">
+<rect x="634" y="548" width="66" height="18" rx="3" fill="#FBE8E2" stroke="#A63D22" stroke-width="2"/>
+<path d="M643 557L691 557" stroke="#A63D22" stroke-width="4" stroke-linecap="round" fill="none"/>
+</g>
+<g transform="rotate(-6 664 631)">
+<rect x="622" y="622" width="84" height="18" rx="3" fill="#FBE8E2" stroke="#A63D22" stroke-width="2"/>
+<path d="M631 631L697 631" stroke="#A63D22" stroke-width="4" stroke-linecap="round" fill="none"/>
+</g>
+<g transform="rotate(4 676 647)">
+<rect x="634" y="638" width="84" height="18" rx="3" fill="#FBE8E2" stroke="#A63D22" stroke-width="2"/>
+<path d="M643 647L709 647" stroke="#A63D22" stroke-width="4" stroke-linecap="round" fill="none"/>
+</g>
+<path d="M606 626V694H742V626" fill="none" stroke="#22252B" stroke-width="5" stroke-linejoin="round"/>
+<rect x="620" y="656" width="108" height="32" rx="5" fill="#FFFFFF" stroke="#22252B" stroke-width="2"/>
+<text x="674" y="679" class="s b" font-size="20" fill="#22252B" text-anchor="middle" data-w="96">report</text>
+<circle cx="606" cy="614" r="19" fill="#22252B" stroke="none" stroke-width="0"/>
+<text x="606" y="621" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">3</text>
+<path d="M798 574L798 700" stroke="#8D8A83" stroke-width="12" stroke-linecap="round" fill="none"/>
+<path d="M974 574L974 700" stroke="#8D8A83" stroke-width="12" stroke-linecap="round" fill="none"/>
+<rect x="776" y="560" width="220" height="20" rx="6" fill="#8D8A83" stroke="none" stroke-width="0"/>
+<g transform="rotate(0 834 496)">
+<rect x="792" y="434" width="84" height="124" rx="5" fill="#FFFFFF" stroke="#8D8A83" stroke-width="3"/>
+<path d="M802 449L866 449" stroke="#8D8A83" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M802 460L855 460" stroke="#8D8A83" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M802 471L866 471" stroke="#8D8A83" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M802 482L855 482" stroke="#8D8A83" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M802 493L866 493" stroke="#8D8A83" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M802 504L855 504" stroke="#8D8A83" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M802 515L866 515" stroke="#8D8A83" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M802 526L855 526" stroke="#8D8A83" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M802 537L866 537" stroke="#8D8A83" stroke-width="4" stroke-linecap="round" fill="none"/>
+</g>
+<g transform="rotate(0 938 496)">
+<rect x="896" y="434" width="84" height="124" rx="5" fill="#FFFFFF" stroke="#0F6660" stroke-width="3"/>
+<path d="M906 449L970 449" stroke="#0F6660" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M906 460L959 460" stroke="#0F6660" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M906 471L970 471" stroke="#0F6660" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M906 482L959 482" stroke="#0F6660" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M906 493L970 493" stroke="#0F6660" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M906 504L959 504" stroke="#0F6660" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M906 515L970 515" stroke="#0F6660" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M906 526L959 526" stroke="#0F6660" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M906 537L970 537" stroke="#0F6660" stroke-width="4" stroke-linecap="round" fill="none"/>
+</g>
+<rect x="776" y="300" width="220" height="76" rx="8" fill="#FFFFFF" stroke="#22252B" stroke-width="3"/>
+<text x="886" y="332" class="m b" font-size="21" fill="#22252B" text-anchor="middle" data-w="200">check.py</text>
+<text x="886" y="360" class="s" font-size="18" fill="#5C6069" text-anchor="middle" data-w="208">numbers, units, links</text>
+<path d="M834 378V428" fill="none" stroke="#22252B" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-22252B)"/>
+<path d="M938 378V428" fill="none" stroke="#22252B" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-22252B)"/>
+<path d="M876 478H896" fill="none" stroke="#22252B" stroke-width="3" stroke-linejoin="round"/>
+<path d="M876 492H896" fill="none" stroke="#22252B" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="776" cy="300" r="19" fill="#22252B" stroke="none" stroke-width="0"/>
+<text x="776" y="307" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">4</text>
+<path d="M580 452C640 396 700 398 786 450" fill="none" stroke="#0F6660" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-0F6660)"/>
+<text x="684" y="392" class="s" font-size="20" fill="#0F6660" text-anchor="middle" data-w="150">new text</text>
+<path d="M1079 642L1076 699" stroke="#22252B" stroke-width="14" stroke-linecap="round" fill="none"/>
+<path d="M1105 642L1108 699" stroke="#22252B" stroke-width="14" stroke-linecap="round" fill="none"/>
+<path d="M1062 648V586a30 28 0 0 1 60 0V648z" fill="#34508F"/>
+<path d="M1116 586L1136 628" stroke="#34508F" stroke-width="13" stroke-linecap="round" fill="none"/>
+<path d="M1068 586L1034 616" stroke="#34508F" stroke-width="13" stroke-linecap="round" fill="none"/>
+<circle cx="1092" cy="530" r="27" fill="#E6ECF8" stroke="#34508F" stroke-width="4"/>
+<path d="M1065 524a27 27 0 0 1 54 0q-20 -14 -54 0z" fill="#34508F"/>
+<circle cx="1084" cy="534" r="3" fill="#22252B" stroke="none" stroke-width="0"/>
+<circle cx="1102" cy="534" r="3" fill="#22252B" stroke="none" stroke-width="0"/>
+<g transform="rotate(-8 1040 626)">
+<rect x="1016" y="596" width="48" height="60" rx="5" fill="#FFFFFF" stroke="#A63D22" stroke-width="3"/>
+<path d="M1026 611L1054 611" stroke="#A63D22" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M1026 622L1043 622" stroke="#A63D22" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M1026 633L1054 633" stroke="#A63D22" stroke-width="4" stroke-linecap="round" fill="none"/>
+</g>
+<text x="1092" y="484" class="s b" font-size="20" fill="#34508F" text-anchor="middle" data-w="110">the user</text>
+<circle cx="1020" cy="478" r="19" fill="#22252B" stroke="none" stroke-width="0"/>
+<text x="1020" y="485" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">5</text>
+<path d="M752 660H1008" fill="none" stroke="#A63D22" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-A63D22)"/>
+<text x="886" y="622" class="s" font-size="18" fill="#A63D22" text-anchor="middle" data-w="150">every cut,</text>
+<text x="886" y="646" class="s" font-size="18" fill="#A63D22" text-anchor="middle" data-w="150">word for word</text>
+<path d="M1092 716V764H341V718" fill="none" stroke="#34508F" stroke-width="3" stroke-linejoin="round" stroke-dasharray="9 8" marker-end="url(#ok-34508F)"/>
+<rect x="570" y="746" width="290" height="36" rx="0" fill="#F6F4EF" stroke="none" stroke-width="0"/>
+<text x="715" y="771" class="s" font-size="20" fill="#34508F" text-anchor="middle" data-w="280">a strip can go back in</text>
+<rect x="56" y="830" width="1088" height="2" rx="0" fill="#D8D2C6" stroke="none" stroke-width="0"/>
+<text x="600" y="862" class="s" font-size="17" fill="#5C6069" text-anchor="middle" data-w="1088">© 2027 Serhat Kucukler (serhatkucukler) · CC BY 4.0 · github.com/serhatkucukler/soundlikehuman-humanizer</text>
+</svg>
