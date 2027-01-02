@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 752" width="1200" height="752" role="img" aria-labelledby="t d">
 <title id="t">The script checks forms, not meaning.</title>
-<desc id="d">Two panels. The left panel, It reports, shows four changes the check script finds: 4 hours to 4 days, another unit, HATA, which means error; -5 to 5, a lost sign, HATA; $4 to €4, another currency, HATA; may be slower to is slower, a lost caution, UYARI, which means warning. The right panel, It misses, shows three changes that still get TAMAM, no error found: does not work to does work, the meaning flips; 0.3, down from 1.1 to 1.1, down from 0.3, two numbers swap places; 5% to 5, a lost percent sign. The line below says that TAMAM means these checks found no error and the report still needs a reader.</desc>
+<desc id="d">Two panels. The left panel, It reports, shows four changes the check script finds: 4 hours to 4 days, another unit, ERROR; -5 to 5, a lost sign, ERROR; $4 to €4, another currency, ERROR; may be slower to is slower, a lost caution, WARNING, which means warning. The right panel, It misses, shows three changes that still get OK, no error found: does not work to does work, the meaning flips; 0.3, down from 1.1 to 1.1, down from 0.3, two numbers swap places; 5% to 5, a lost percent sign. The line below says that OK means these checks found no error and the report still needs a reader.</desc>
 <style>
 .s { font-family: -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
 .h { font-family: Georgia, 'Times New Roman', serif; }
@@ -18,46 +18,46 @@
 <text x="82" y="276" class="m b" font-size="21" fill="#22252B" data-w="350">4 hours → 4 days</text>
 <text x="82" y="304" class="s" font-size="19" fill="#5C6069" data-w="350">another unit</text>
 <rect x="446" y="252" width="154" height="58" rx="8" fill="#A63D22" stroke="#A63D22" stroke-width="3"/>
-<text x="523" y="276" class="m b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="140">HATA</text>
-<text x="523" y="299" class="s" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="140">error</text>
+<text x="523" y="276" class="m b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="140">ERROR</text>
+<text x="523" y="299" class="s" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="140">fix it</text>
 <path d="M82 322L600 322" stroke="#D8D2C6" stroke-width="2" stroke-linecap="round" fill="none"/>
 <text x="82" y="358" class="m b" font-size="21" fill="#22252B" data-w="350">-5 → 5</text>
 <text x="82" y="386" class="s" font-size="19" fill="#5C6069" data-w="350">the sign is lost</text>
 <rect x="446" y="334" width="154" height="58" rx="8" fill="#A63D22" stroke="#A63D22" stroke-width="3"/>
-<text x="523" y="358" class="m b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="140">HATA</text>
-<text x="523" y="381" class="s" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="140">error</text>
+<text x="523" y="358" class="m b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="140">ERROR</text>
+<text x="523" y="381" class="s" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="140">fix it</text>
 <path d="M82 404L600 404" stroke="#D8D2C6" stroke-width="2" stroke-linecap="round" fill="none"/>
 <text x="82" y="440" class="m b" font-size="21" fill="#22252B" data-w="350">$4 → €4</text>
 <text x="82" y="468" class="s" font-size="19" fill="#5C6069" data-w="350">another currency</text>
 <rect x="446" y="416" width="154" height="58" rx="8" fill="#A63D22" stroke="#A63D22" stroke-width="3"/>
-<text x="523" y="440" class="m b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="140">HATA</text>
-<text x="523" y="463" class="s" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="140">error</text>
+<text x="523" y="440" class="m b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="140">ERROR</text>
+<text x="523" y="463" class="s" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="140">fix it</text>
 <path d="M82 486L600 486" stroke="#D8D2C6" stroke-width="2" stroke-linecap="round" fill="none"/>
 <text x="82" y="522" class="m b" font-size="21" fill="#22252B" data-w="350">may be slower → is slower</text>
 <text x="82" y="550" class="s" font-size="19" fill="#5C6069" data-w="350">the caution is lost</text>
 <rect x="446" y="498" width="154" height="58" rx="8" fill="#FFFFFF" stroke="#A63D22" stroke-width="3"/>
-<text x="523" y="522" class="m b" font-size="20" fill="#A63D22" text-anchor="middle" data-w="140">UYARI</text>
-<text x="523" y="545" class="s" font-size="18" fill="#A63D22" text-anchor="middle" data-w="140">warning</text>
+<text x="523" y="522" class="m b" font-size="20" fill="#A63D22" text-anchor="middle" data-w="140">WARNING</text>
+<text x="523" y="545" class="s" font-size="18" fill="#A63D22" text-anchor="middle" data-w="140">read it</text>
 <text x="684" y="282" class="m b" font-size="20" fill="#22252B" data-w="325">does not work → does work</text>
 <text x="684" y="312" class="s" font-size="19" fill="#5C6069" data-w="320">the meaning flips</text>
 <rect x="1012" y="259" width="106" height="58" rx="8" fill="#E6E2D9" stroke="#8D8A83" stroke-width="2"/>
-<text x="1065" y="283" class="m b" font-size="20" fill="#22252B" text-anchor="middle" data-w="94">TAMAM</text>
+<text x="1065" y="283" class="m b" font-size="20" fill="#22252B" text-anchor="middle" data-w="94">OK</text>
 <text x="1065" y="306" class="s" font-size="18" fill="#22252B" text-anchor="middle" data-w="94">no error</text>
 <path d="M684 336L1118 336" stroke="#D8D2C6" stroke-width="2" stroke-linecap="round" fill="none"/>
 <text x="684" y="378" class="m b" font-size="20" fill="#22252B" data-w="325">0.3, down from 1.1 →</text>
 <text x="684" y="405" class="m b" font-size="20" fill="#22252B" data-w="325">1.1, down from 0.3</text>
 <text x="684" y="436" class="s" font-size="19" fill="#5C6069" data-w="320">two numbers swap places</text>
 <rect x="1012" y="369" width="106" height="58" rx="8" fill="#E6E2D9" stroke="#8D8A83" stroke-width="2"/>
-<text x="1065" y="393" class="m b" font-size="20" fill="#22252B" text-anchor="middle" data-w="94">TAMAM</text>
+<text x="1065" y="393" class="m b" font-size="20" fill="#22252B" text-anchor="middle" data-w="94">OK</text>
 <text x="1065" y="416" class="s" font-size="18" fill="#22252B" text-anchor="middle" data-w="94">no error</text>
 <path d="M684 460L1118 460" stroke="#D8D2C6" stroke-width="2" stroke-linecap="round" fill="none"/>
 <text x="684" y="502" class="m b" font-size="20" fill="#22252B" data-w="325">5% → 5</text>
 <text x="684" y="532" class="s" font-size="19" fill="#5C6069" data-w="320">the percent sign is lost</text>
 <rect x="1012" y="479" width="106" height="58" rx="8" fill="#E6E2D9" stroke="#8D8A83" stroke-width="2"/>
-<text x="1065" y="503" class="m b" font-size="20" fill="#22252B" text-anchor="middle" data-w="94">TAMAM</text>
+<text x="1065" y="503" class="m b" font-size="20" fill="#22252B" text-anchor="middle" data-w="94">OK</text>
 <text x="1065" y="526" class="s" font-size="18" fill="#22252B" text-anchor="middle" data-w="94">no error</text>
 <rect x="56" y="604" width="1088" height="64" rx="10" fill="#22252B" stroke="none" stroke-width="0"/>
-<text x="600" y="644" class="h b" font-size="24" fill="#FFFFFF" text-anchor="middle" data-w="1040">TAMAM means these checks found no error. The report still needs a reader.</text>
+<text x="600" y="644" class="h b" font-size="24" fill="#FFFFFF" text-anchor="middle" data-w="1040">OK means these checks found no error. The report still needs a reader.</text>
 <rect x="56" y="700" width="1088" height="2" rx="0" fill="#D8D2C6" stroke="none" stroke-width="0"/>
 <text x="600" y="732" class="s" font-size="17" fill="#5C6069" text-anchor="middle" data-w="1088">© 2027 Serhat Kucukler (serhatkucukler) · CC BY 4.0 · github.com/serhatkucukler/soundlikehuman-humanizer</text>
 </svg>

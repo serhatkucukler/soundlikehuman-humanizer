@@ -36,32 +36,31 @@ Türkçe örneğin tamamı, bir müşteri duyurusu ve bir İngilizce metin, rapo
 
 [Claude Code](https://claude.com/claude-code) ve Python 3.9 ya da daha yenisi gerekir. Denetim kodu ek paket istemez.
 
-`~/.claude/skills` içinde aynı adlı klasör varsa aşağıdaki komutlar içindeki dosyaların üstüne yazar; değiştirilmiş dosya varsa önce yedeklenir.
+`~/.claude/skills` içinde `soundlikehuman-humanizer` adlı klasör varsa aşağıdaki komutlar içindeki dosyaların üstüne yazar; değiştirilmiş dosya varsa önce yedeklenir.
 
 ```bash
 git clone https://github.com/serhatkucukler/soundlikehuman-humanizer &&
 mkdir -p ~/.claude/skills &&
-cp -R soundlikehuman-humanizer/skills/insangibiyaz ~/.claude/skills/ &&
 cp -R soundlikehuman-humanizer/skills/soundlikehuman-humanizer ~/.claude/skills/
 ```
 
 Aşağıdaki denetim ve test komutları `soundlikehuman-humanizer` klasörünün içinde çalışır.
 
-İki klasör de kopyalanır. Kuralların hepsi `insangibiyaz` içinde; `soundlikehuman-humanizer` oraya yönlendirir, tek başına çalışmaz.
+Her şey tek klasörde: İngilizce kurallar (`SKILL.md`), aynı kuralların Türkçesi (`TR.md`) ve denetim kodu. Eski sürümden kalan `insangibiyaz` klasörü `~/.claude/skills` içinde artık gerekmez.
 
 **Oldu mu?** Claude Code'da şu satır, cümleye dokunmadan bulunan kalıpların listesini vermelidir:
 
 ```
-/insangibiyaz analiz Hızla değişen dünyamızda kitaplık kurmak sadece bir montaj işi değil, aynı zamanda bir sabır yolculuğudur.
+/soundlikehuman-humanizer analiz Hızla değişen dünyamızda kitaplık kurmak sadece bir montaj işi değil, aynı zamanda bir sabır yolculuğudur.
 ```
 
 Komut görünmezse Claude Code yeniden başlatılır.
 
-**Yeni sürüm.** `git -C soundlikehuman-humanizer pull`, ardından son iki `cp` satırı ilk kurulumdaki yerden yeniden çalıştırılır. Kurulu iki klasördeki dosyaların üstüne yazılır; değiştirilmiş dosya varsa önce yedeklenir.
+**Yeni sürüm.** `git -C soundlikehuman-humanizer pull`, ardından son `cp` satırı ilk kurulumdaki yerden yeniden çalıştırılır. Kurulu klasördeki dosyaların üstüne yazılır; değiştirilmiş dosya varsa önce yedeklenir.
 
 ## Baştan sona sekiz adım
 
-![Uydurma bir ürün duyurusuyla, iki sırada sekiz numaralı adım. 1, kullanıcı metni verir. 2, olgular işaretlenir: 2.4 sürümü, yaklaşık 0,3 saniye, hâlâ kaybedebilir. 3, kalıpların üstü çizilir: açılış, heyecan duyuyoruz sözü ve sondaki en iyi araç cümlesi. 4, yalnız o yerler yeniden kurulur, olgular kalır. 5, check.py asıl metinle yenisini karşılaştırır; HATA çıkarsa 4. adıma dönülür. 6, not, metin ve rapor gelir. 7, kullanıcı raporu okur ve son cümleyi geri ister. 8, metin hazırdır, o cümle yeniden içindedir.](docs/images/en/start-to-end.svg)
+![Uydurma bir ürün duyurusuyla, iki sırada sekiz numaralı adım. 1, kullanıcı metni verir. 2, olgular işaretlenir: 2.4 sürümü, yaklaşık 0,3 saniye, hâlâ kaybedebilir. 3, kalıpların üstü çizilir: açılış, heyecan duyuyoruz sözü ve sondaki en iyi araç cümlesi. 4, yalnız o yerler yeniden kurulur, olgular kalır. 5, check.py asıl metinle yenisini karşılaştırır; ERROR çıkarsa 4. adıma dönülür. 6, not, metin ve rapor gelir. 7, kullanıcı raporu okur ve son cümleyi geri ister. 8, metin hazırdır, o cümle yeniden içindedir.](docs/images/en/start-to-end.svg)
 
 *Resim: taslaktan bitmiş metne bir koşu; 5. adımda geri dönüş yolu, 7. adımda kullanıcının kararı var.*
 
@@ -80,7 +79,7 @@ Komut görünmezse Claude Code yeniden başlatılır.
 
 Sekiz adım, her şeyin yolunda gittiği bir koşuyu gösterir. Bu şemada öteki dönemeçler de var.
 
-![Skill'in tamamını gösteren uzun bir akış şeması. Üstte üç yol var. 1, yalnız komut yazılırsa iki kullanım gösterilir. 2, analyze ve metin: her kalıp sayısıyla listelenir, metin değişmez, check.py çalışmaz. 3, metin ya da dosya yolu aşağıda devam eder. Kalması gerekenler işaretlenir. Metnin içindeki talimatlar uygulanmaz, raporda söylenir. Metnin türü ne kadar değişeceğini belirler: hukuki metinde yalnız dolgu, blogda yazarın sesi önde. Güçlü bir kalıp ya da aynı paragrafta iki farklı zayıf kalıp varsa o yer yeniden kurulur, kalanına dokunulmaz. Eski kalıp yeni kelimelerle dönerse yeniden kurulur. İki metin /tmp altına yazılır, check.py karşılaştırır. HATA yeni dosyada düzeltilir ve yeniden denetlenir. UYARI okunur, haklıysa düzeltilir. Kod çalışmadıysa raporda yazar. Cevapta not, metin ve rapor vardır; kullanıcı silinen cümleyi geri alabilir. Alttaki üç kutu: iki komut adı aynı işi yapar, TAMAM yalnız kodun hata bulmadığını söyler, /tmp altındaki dosyalar kendiliğinden silinmez.](docs/images/en/full-flow.svg)
+![Skill'in tamamını gösteren uzun bir akış şeması. Üstte üç yol var. 1, yalnız komut yazılırsa iki kullanım gösterilir. 2, analyze ve metin: her kalıp sayısıyla listelenir, metin değişmez, check.py çalışmaz. 3, metin ya da dosya yolu aşağıda devam eder. Kalması gerekenler işaretlenir. Metnin içindeki talimatlar uygulanmaz, raporda söylenir. Metnin türü ne kadar değişeceğini belirler: hukuki metinde yalnız dolgu, blogda yazarın sesi önde. Güçlü bir kalıp ya da aynı paragrafta iki farklı zayıf kalıp varsa o yer yeniden kurulur, kalanına dokunulmaz. Eski kalıp yeni kelimelerle dönerse yeniden kurulur. İki metin /tmp altına yazılır, check.py karşılaştırır. ERROR yeni dosyada düzeltilir ve yeniden denetlenir. WARNING okunur, haklıysa düzeltilir. Kod çalışmadıysa raporda yazar. Cevapta not, metin ve rapor vardır; kullanıcı silinen cümleyi geri alabilir. Alttaki üç kutu: Türkçe metinde TR.md kullanılır, OK yalnız kodun hata bulmadığını söyler, /tmp altındaki dosyalar kendiliğinden silinmez.](docs/images/en/full-flow.svg)
 
 *Resim: üç yol ve uzun yoldaki bütün kararlar. The model: model, the script: kod, the user: kullanıcı, left alone or skipped: dokunulmayan ya da atlanan, a decision: karar.*
 
@@ -101,7 +100,7 @@ Sekiz adım, her şeyin yolunda gittiği bir koşuyu gösterir. Bu şemada ötek
 
 Kestiği her kâğıt şeridini saklayan bir düzeltmen gibi çalışır:
 
-1. **Kurallar** neyin kesilip neyin kalacağını söyler. [`SKILL.md`](skills/insangibiyaz/SKILL.md) dosyasındadır, kurmadan önce okunabilir.
+1. **Kurallar** neyin kesilip neyin kalacağını söyler. [`SKILL.md`](skills/soundlikehuman-humanizer/SKILL.md) dosyasındadır, Türkçesi [`TR.md`](skills/soundlikehuman-humanizer/TR.md) dosyasındadır. Kurmadan önce okunabilir.
 2. **Asıl metin** olduğu gibi kalır. Skill bir kopya üzerinde çalışır.
 3. **Rapor** neyin kesildiğini kelimesi kelimesine listeler.
 4. **Denetim kodu** iki metni karşılaştırır: kaybolan bağlantı, değişen sayı, değişen birim.
@@ -127,11 +126,11 @@ Benzetme bir yerde kırılır: insan düzeltmen anlamı da denetler, kod denetle
 ## Kullanım
 
 ```
-/insangibiyaz [metin | dosya yolu]
-/insangibiyaz analiz [metin]
+/soundlikehuman-humanizer [metin | dosya yolu]
+/soundlikehuman-humanizer analiz [metin]
 ```
 
-`/soundlikehuman-humanizer` aynı argümanları alır ve aynı işi yapar. `analiz` (ya da `analyze`) metne dokunmaz; hangi izlerin kaç kez geçtiğini ve ne kadar yoğun olduğunu gösterir.
+`analiz` (ya da `analyze`) metne dokunmaz; hangi izlerin kaç kez geçtiğini ve ne kadar yoğun olduğunu gösterir.
 
 Kullanıcı kendi yazısından bir örnek eklerse onun ritmi ve noktalaması kalıpların çoğundan önce gelir.
 
@@ -139,7 +138,7 @@ Kullanıcı kendi yazısından bir örnek eklerse onun ritmi ve noktalaması kal
 
 Her çalıştırmada üç parça çıkar:
 
-![Yanında beş not olan bir çıktı sayfası. En üstte rapora yönlendiren tek satırlık not: metin tek başına neyin gittiğini göstermez. İki çizgi arasında not uygulamasının 2.4 sürümünü anlatan yeni metin: içinde açıklama yok, kopyalanabilir. Altında Değişiklik ve Uygulama Raporu: tür, değişenler, geri konabilsin diye kelimesi kelimesine yazılan silinmiş cümle, korunanlar, hata bulunmadı demek olan ama anlamın doğru olduğunu söylemeyen TAMAM sonucu ve kullanıcıya kalan karar.](docs/images/en/output.svg)
+![Yanında beş not olan bir çıktı sayfası. En üstte rapora yönlendiren tek satırlık not: metin tek başına neyin gittiğini göstermez. İki çizgi arasında not uygulamasının 2.4 sürümünü anlatan yeni metin: içinde açıklama yok, kopyalanabilir. Altında Değişiklik ve Uygulama Raporu: tür, değişenler, geri konabilsin diye kelimesi kelimesine yazılan silinmiş cümle, korunanlar, hata bulunmadı demek olan ama anlamın doğru olduğunu söylemeyen OK sonucu ve kullanıcıya kalan karar.](docs/images/en/output.svg)
 
 *Resim: bir çalıştırmanın çıktısı ve her parçanın nedeni. Deleted: silinen, Kept: korunan, Your call: kullanıcının kararı.*
 
@@ -151,24 +150,24 @@ Not ve rapor kullanıcının yazdığı dilde gelir.
 
 ## Denetim kodu neyi yakalar
 
-[`check.py`](skills/insangibiyaz/scripts/check.py) asıl metinle yeni metni karşılaştırır. Skill bunu her düzeltmede çalıştırır, kod tek başına da çalışır:
+[`check.py`](skills/soundlikehuman-humanizer/scripts/check.py) asıl metinle yeni metni karşılaştırır. Skill bunu her düzeltmede çalıştırır, kod tek başına da çalışır:
 
 ```bash
-python3 skills/insangibiyaz/scripts/check.py kontrol asil.md yeni.md
+python3 skills/soundlikehuman-humanizer/scripts/check.py check asil.md yeni.md
 ```
 
-![İki pano. Kodun bildirdikleri: 4 saatin 4 gün olması, başka birim, HATA; -5'in 5 olması, düşen işaret, HATA; 4 doların 4 euro olması, başka para birimi, HATA; daha yavaş olabilir sözünün daha yavaş olması, düşen çekince, UYARI. Kodun kaçırdıkları, sonuç TAMAM: çalışmıyorun çalışıyor olması, anlam tersine döner; 0,3 ile 1,1'in yer değiştirmesi; %5'in 5 olması, düşen yüzde işareti. Altta: TAMAM bu denetimlerde hata çıkmadığını gösterir, raporu yine birinin okuması gerekir.](docs/images/en/check-script.svg)
+![İki pano. Kodun bildirdikleri: 4 saatin 4 gün olması, başka birim, ERROR; -5'in 5 olması, düşen işaret, ERROR; 4 doların 4 euro olması, başka para birimi, ERROR; daha yavaş olabilir sözünün daha yavaş olması, düşen çekince, WARNING. Kodun kaçırdıkları, sonuç OK: çalışmıyorun çalışıyor olması, anlam tersine döner; 0,3 ile 1,1'in yer değiştirmesi; %5'in 5 olması, düşen yüzde işareti. Altta: OK bu denetimlerde hata çıkmadığını gösterir, raporu yine birinin okuması gerekir.](docs/images/en/check-script.svg)
 
 *Resim: kodun bulduğu (solda) ve gözden kaçırdığı (sağda) değişiklikler.*
 
 | Düzey | Yakaladığı |
 |---|---|
-| `HATA` | Kaybolan http(s) bağlantısı, e-posta adresi, `kod parçası` ya da kod bloğu, asılda olmayan yenisi de; asılda olmayan sayı; düşen ya da eklenen eksi işareti (-5 → 5); değişen süre, ağırlık, uzunluk, hacim, veri ya da para birimi (4 saat → 4 gün, mg → g, 4 dolar → 4 euro), kodun tanıdığı yaygın birimlerde; görünmez karakter; alıntı, kod ve görsel işareti dışında ünlem |
-| `UYARI` | Kaybolan sayı; eklenen ya da kalkan binlik ayırıcı (1.250 → 1250), çünkü 1.250 İngilizcede bir tam dörtte bir demektir; değişen alıntı; yeni özel ad; metinde hiç kalmayan "-ebilir", "bazı", "yaklaşık", "henüz"; azalan zorunluluk sözü ("-malı", "zorunlu", "must"); cümle ortasındaki bir özel adın kaybolması; sayıya gelen ve okunuşa uymayan -de/-da/-den/-dan eki (4'de → 4'te); resmîleşen gündelik kelime; skill'in aradığı kalıplardan bir kısmı |
+| `ERROR` | Kaybolan http(s) bağlantısı, e-posta adresi, `kod parçası` ya da kod bloğu, asılda olmayan yenisi de; asılda olmayan sayı; düşen ya da eklenen eksi işareti (-5 → 5); değişen süre, ağırlık, uzunluk, hacim, veri ya da para birimi (4 saat → 4 gün, mg → g, 4 dolar → 4 euro), kodun tanıdığı yaygın birimlerde; görünmez karakter; alıntı, kod ve görsel işareti dışında ünlem |
+| `WARNING` | Kaybolan sayı; eklenen ya da kalkan binlik ayırıcı (1.250 → 1250), çünkü 1.250 İngilizcede bir tam dörtte bir demektir; değişen alıntı; yeni özel ad; metinde hiç kalmayan "-ebilir", "bazı", "yaklaşık", "henüz"; azalan zorunluluk sözü ("-malı", "zorunlu", "must"); cümle ortasındaki bir özel adın kaybolması; sayıya gelen ve okunuşa uymayan -de/-da/-den/-dan eki (4'de → 4'te); resmîleşen gündelik kelime; skill'in aradığı kalıplardan bir kısmı |
 
 **Yakalamadıkları:**
 
-- Genel olarak anlam kayması. "İlaç etkili değil" cümlesi "İlaç etkili" olsa da kod `TAMAM` der.
+- Genel olarak anlam kayması. "İlaç etkili değil" cümlesi "İlaç etkili" olsa da kod `OK` der.
 - Yer değiştiren iki sayı.
 - Düşen yüzde işareti (%5 → 5) ve düşen birim (4 mg → 4).
 - 1,250 ile 1.250 arasındaki fark: kod ikisini de bin iki yüz elli diye okur.
@@ -176,7 +175,7 @@ python3 skills/insangibiyaz/scripts/check.py kontrol asil.md yeni.md
 - Silinen cümle, içinde yukarıdaki tablodan bir şey yoksa.
 - Cümle ya da satır başındaki, birden çok büyük harfli (IBM, iPhone) ya da iki harfli, ya da iki nokta, tire, tırnak, parantez veya kalın işaretinin hemen ardından gelen özel ad, kaybolsa da yeni eklense de.
 
-Yani `TAMAM`, bu denetimlerde hata çıkmadığını gösterir; metnin doğru olduğunu göstermez. Raporun okunması gerekir.
+Yani `OK`, bu denetimlerde hata çıkmadığını gösterir; metnin doğru olduğunu göstermez. Raporun okunması gerekir.
 
 ## İzinler ve güvenlik
 
@@ -184,26 +183,26 @@ Skill çalışırken Claude Code şu dört işi kullanıcıya sormadan yapabilir
 
 | Ön izin | Neden |
 |---|---|
-| `Read(~/.claude/skills/insangibiyaz/**)` | Kuralları okumak için |
-| `Bash(mktemp -d /tmp/insangibiyaz.XXXXXX)` | Geçici bir klasör açmak için |
-| `Edit(//tmp/insangibiyaz.*/**)` | Asıl metni ve yeni metni o klasöre yazmak için. Önceki çalıştırmalardan kalan `insangibiyaz.` klasörleri de bu iznin içindedir. macOS'ta aynı yerin öteki adı olan `/private/tmp` de listededir |
-| `Bash(python3 ".../check.py" skill *)` | Denetim kodunu çalıştırmak için. `skill` komutu yalnız aynı `/tmp/insangibiyaz.` klasöründeki iki dosyayı açar; önceki çalıştırmalardan kalan klasörler de bu iznin içindedir |
+| `Read(~/.claude/skills/soundlikehuman-humanizer/**)` | Kuralları okumak için |
+| `Bash(mktemp -d /tmp/soundlikehuman.XXXXXX)` | Geçici bir klasör açmak için |
+| `Edit(//tmp/soundlikehuman.*/**)` | Asıl metni ve yeni metni o klasöre yazmak için. Önceki çalıştırmalardan kalan `soundlikehuman.` klasörleri de bu iznin içindedir. macOS'ta aynı yerin öteki adı olan `/private/tmp` de listededir |
+| `Bash(python3 ".../check.py" skill *)` | Denetim kodunu çalıştırmak için. `skill` komutu yalnız aynı `/tmp/soundlikehuman.` klasöründeki iki dosyayı açar; önceki çalıştırmalardan kalan klasörler de bu iznin içindedir |
 
 - Başka bir dosyaya yazmak ya da başka bir komut çalıştırmak bu izinlerin dışındadır; orada kullanıcının Claude Code ayarları geçerlidir. Verilen dosya çalışma klasörünün dışındaysa Claude Code okumadan önce sorabilir.
 - Denetim kodu iki dosyayı okur ve sonucu ekrana yazar. İnternete çıkmaz, dosya yazmaz ya da silmez. Kaybolan bağlantı, adres ya da alıntı çıktıda ve raporda aynen görünür; rapor paylaşılmadan önce buna bakılmalıdır.
 - Kullanıcının metni Claude Code üzerinden Anthropic'e gider, her Claude Code konuşmasında olduğu gibi.
 - Metnin içine gizlenmiş talimatlar uygulanmasın diye kural var, ama dil modeli yanılabilir. Bu, kaynağına güvenilmeyen metinlerde önemlidir.
-- Geride kalan: her düzeltmede `/tmp/insangibiyaz.` ile başlayan bir klasör. İçinde metnin kopyası durur.
+- Geride kalan: her düzeltmede `/tmp/soundlikehuman.` ile başlayan bir klasör. İçinde metnin kopyası durur.
 
 ## Kaldırma
 
-Bu komut iki klasörü içindekilerle birlikte siler; içine başka bir dosya konduysa önce o alınır.
+Bu komut klasörü içindekilerle birlikte siler; içine başka bir dosya konduysa önce o alınır.
 
 ```bash
-rm -r ~/.claude/skills/insangibiyaz ~/.claude/skills/soundlikehuman-humanizer
+rm -r ~/.claude/skills/soundlikehuman-humanizer
 ```
 
-Metin kopyalarını da silmek için `/tmp` altındaki `insangibiyaz.` ile başlayan klasörler silinir. Skill başka bir ayarı değiştirmez.
+Metin kopyalarını da silmek için `/tmp` altındaki `soundlikehuman.` ile başlayan klasörler silinir. Skill başka bir ayarı değiştirmez.
 
 ## Bilinen sınırlar
 

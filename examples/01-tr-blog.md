@@ -30,5 +30,5 @@ Düzenli sıkılan vidalar rafları daha düz tutar. İlk kitaplığım yamuk ç
 - **Uygulanan kurallar:** 1 sahte karşıtlık, 2 vecize kapanış, 7 boş açılış, 24 "olanak sağlar", 25 "olarak" fazlası
 - **Silinenler:** "Hızla değişen dünyamızda kitaplığı kendimiz kurmak giderek daha fazla önem kazanıyor." · son paragraftan "Unutmayın, küçük adımlar büyük fark yaratır."
 - **Korunanlar:** 9 saat, mart ayı, "daha uzun olabilir" çekincesi, ters takılan raf, "az kalsın hepsini geri söküyordum"
-- **Denetim kodu sonucu:** `TAMAM`
+- **Denetim kodu sonucu:** `OK`
 - **Senin kararın:** Kapanış cümlesi silindi; yazıyı bir öğütle bitirmek istiyorsan geri koyabilirsin.

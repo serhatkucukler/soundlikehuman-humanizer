@@ -46,7 +46,7 @@ SOFTWARE.
 Part of the translationese section was adapted from Metinoskop by way of tahiryildiz/insanca. **Metinoskop's own CC BY 4.0 license applies to this part.** If you reuse it: credit the author, link the license and say what you changed.
 
 Where it is:
-- `skills/insangibiyaz/SKILL.md`, section 5: row 28 and the paragraphs "Anlamı bozan çeviri" and "Şüphede geri çeviri"
-- `skills/insangibiyaz/scripts/check.py`: the patterns labelled "çeviri kalıbı" and "anlamı bozan çeviri"
+- `skills/soundlikehuman-humanizer/TR.md`, section 5: row 28 and the paragraphs "Anlamı bozan çeviri" and "Şüphede geri çeviri"
+- `skills/soundlikehuman-humanizer/scripts/check.py`: the patterns labelled "translation calque" and "possible meaning-breaking translation"
 
 Changes made: a few items were selected, the explanations were shortened and merged into the table, and some items were turned into regular expressions.

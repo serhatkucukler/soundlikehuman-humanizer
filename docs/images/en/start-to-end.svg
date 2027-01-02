@@ -82,7 +82,7 @@
 <circle cx="858" cy="221" r="9" fill="none" stroke="#22252B" stroke-width="5"/>
 <path d="M1070 524V596" fill="none" stroke="#22252B" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-22252B)"/>
 <path d="M950 596V524" fill="none" stroke="#A63D22" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-A63D22)"/>
-<text x="936" y="566" class="s b" font-size="19" fill="#A63D22" text-anchor="end" data-w="220">HATA (error): fix it</text>
+<text x="936" y="566" class="s b" font-size="19" fill="#A63D22" text-anchor="end" data-w="220">ERROR: fix it</text>
 <rect x="912" y="604" width="196" height="72" rx="8" fill="#FFFFFF" stroke="#22252B" stroke-width="3"/>
 <text x="1010" y="638" class="m b" font-size="21" fill="#22252B" text-anchor="middle" data-w="172">check.py</text>
 <text x="1010" y="664" class="s" font-size="18" fill="#5C6069" text-anchor="middle" data-w="192">numbers, units, links</text>

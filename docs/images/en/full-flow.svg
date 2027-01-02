@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 2436" width="1200" height="2436" role="img" aria-labelledby="t d">
 <title id="t">Three ways in, and the rewrite step by step.</title>
-<desc id="d">A flow chart. After the command there are three routes. 1, nothing: the two uses are shown. 2, analyze and a text: each pattern is listed with its count and density, the text stays as it is and check.py does not run. 3, a text or a file path: the long route. What has to stay is marked. Instructions inside the text are not followed and are reported. The type of text sets how much may change. A strong pattern, or two different weak ones in one paragraph, means that this place is rebuilt; everything else is left alone. The result is read again, and an old pattern in new words goes back to be rebuilt. Both texts are saved in a private folder under /tmp and check.py compares them. HATA, an error, is fixed in a new file and checked again. UYARI, a warning, is read and fixed if it is right. The answer has a note, the text and the report. The user can have a deleted sentence back. Below: both command names do the same job, TAMAM only means that the script found no error, and the files under /tmp are not deleted automatically.</desc>
+<desc id="d">A flow chart. After the command there are three routes. 1, nothing: the two uses are shown. 2, analyze and a text: each pattern is listed with its count and density, the text stays as it is and check.py does not run. 3, a text or a file path: the long route. What has to stay is marked. Instructions inside the text are not followed and are reported. The type of text sets how much may change. A strong pattern, or two different weak ones in one paragraph, means that this place is rebuilt; everything else is left alone. The result is read again, and an old pattern in new words goes back to be rebuilt. Both texts are saved in a private folder under /tmp and check.py compares them. ERROR, an error, is fixed in a new file and checked again. WARNING, a warning, is read and fixed if it is right. The answer has a note, the text and the report. The user can have a deleted sentence back. Below: Turkish text is handled with TR.md, OK only means that the script found no error, and the files under /tmp are not deleted automatically.</desc>
 <style>
 .s { font-family: -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
 .h { font-family: Georgia, 'Times New Roman', serif; }
@@ -133,8 +133,8 @@
 <rect x="80" y="1454" width="560" height="82" rx="9" fill="#DFF1EE" stroke="#0F6660" stroke-width="3"/>
 <text x="94" y="1481" class="s" font-size="18" fill="#22252B" data-w="536">Save both texts in a new private folder</text>
 <text x="94" y="1515" class="s b" font-size="18" fill="#0F6660" data-w="66">writes</text>
-<rect x="162" y="1494" width="232" height="30" rx="5" fill="#0F6660" stroke="#0F6660" stroke-width="2"/>
-<text x="278" y="1515" class="m" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="226">/tmp/insangibiyaz.*/</text>
+<rect x="154" y="1494" width="248" height="30" rx="5" fill="#0F6660" stroke="#0F6660" stroke-width="2"/>
+<text x="278" y="1515" class="m" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="244">/tmp/soundlikehuman.*/</text>
 <path d="M360 1538V1567" fill="none" stroke="#22252B" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-22252B)"/>
 <rect x="80" y="1570" width="560" height="68" rx="9" fill="#F8F0D8" stroke="#7A5A0B" stroke-width="3"/>
 <text x="94" y="1597" class="m b" font-size="18" fill="#22252B" data-w="536">check.py skill &lt;original&gt; &lt;rewrite&gt;</text>
@@ -145,7 +145,7 @@
 <path d="M642 1604H713" fill="none" stroke="#5C6069" stroke-width="3" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#ok-5C6069)"/>
 <path d="M360 1640V1669" fill="none" stroke="#22252B" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-22252B)"/>
 <path d="M190 1672H530L550 1704L530 1736H190L170 1704z" fill="#FFFFFF" stroke="#22252B" stroke-width="3" stroke-linejoin="round"/>
-<text x="360" y="1710" class="s b" font-size="18" fill="#22252B" text-anchor="middle" data-w="348">HATA, an error?</text>
+<text x="360" y="1710" class="s b" font-size="18" fill="#22252B" text-anchor="middle" data-w="348">ERROR?</text>
 <path d="M550 1704H713" fill="none" stroke="#22252B" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-22252B)"/>
 <text x="631" y="1695" class="s b" font-size="18" fill="#22252B" text-anchor="middle" data-w="166">yes</text>
 <rect x="716" y="1670" width="404" height="68" rx="9" fill="#DFF1EE" stroke="#0F6660" stroke-width="3"/>
@@ -156,7 +156,7 @@
 <path d="M360 1738V1767" fill="none" stroke="#22252B" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-22252B)"/>
 <text x="372" y="1758" class="s b" font-size="18" fill="#22252B" data-w="260">no</text>
 <path d="M190 1770H530L550 1802L530 1834H190L170 1802z" fill="#FFFFFF" stroke="#22252B" stroke-width="3" stroke-linejoin="round"/>
-<text x="360" y="1808" class="s b" font-size="18" fill="#22252B" text-anchor="middle" data-w="348">UYARI, a warning?</text>
+<text x="360" y="1808" class="s b" font-size="18" fill="#22252B" text-anchor="middle" data-w="348">WARNING?</text>
 <path d="M550 1802H713" fill="none" stroke="#22252B" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-22252B)"/>
 <text x="631" y="1793" class="s b" font-size="18" fill="#22252B" text-anchor="middle" data-w="166">yes</text>
 <rect x="716" y="1768" width="404" height="68" rx="9" fill="#DFF1EE" stroke="#0F6660" stroke-width="3"/>
@@ -185,12 +185,12 @@
 <rect x="298" y="2140" width="124" height="32" rx="16" fill="#22252B" stroke="none" stroke-width="0"/>
 <text x="360" y="2162" class="s b" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="110">end</text>
 <rect x="40" y="2220" width="364" height="136" rx="12" fill="#DFF1EE" stroke="#0F6660" stroke-width="3"/>
-<text x="58" y="2252" class="h b" font-size="21" fill="#22252B" data-w="330">Two names, one skill</text>
-<text x="58" y="2282" class="s" font-size="18" fill="#22252B" data-w="342">/insangibiyaz does the same job. If</text>
-<text x="58" y="2306" class="s" font-size="18" fill="#22252B" data-w="342">its folder is missing, the English</text>
-<text x="58" y="2330" class="s" font-size="18" fill="#22252B" data-w="342">name says so and stops.</text>
+<text x="58" y="2252" class="h b" font-size="21" fill="#22252B" data-w="330">Turkish text</text>
+<text x="58" y="2282" class="s" font-size="18" fill="#22252B" data-w="342">The skill reads TR.md in its folder,</text>
+<text x="58" y="2306" class="s" font-size="18" fill="#22252B" data-w="342">the same rules in Turkish, with</text>
+<text x="58" y="2330" class="s" font-size="18" fill="#22252B" data-w="342">the Turkish-only patterns.</text>
 <rect x="418" y="2220" width="364" height="136" rx="12" fill="#F8F0D8" stroke="#7A5A0B" stroke-width="3"/>
-<text x="436" y="2252" class="h b" font-size="21" fill="#22252B" data-w="330">TAMAM is not “right”</text>
+<text x="436" y="2252" class="h b" font-size="21" fill="#22252B" data-w="330">OK is not “right”</text>
 <text x="436" y="2282" class="s" font-size="18" fill="#22252B" data-w="342">It means that the script found no</text>
 <text x="436" y="2306" class="s" font-size="18" fill="#22252B" data-w="342">error. A change of meaning can</text>
 <text x="436" y="2330" class="s" font-size="18" fill="#22252B" data-w="342">pass, so the report needs a reader.</text>

@@ -38,5 +38,5 @@ Bakımı sistemin performansını artırmak için yapıyoruz. Uzarsa durum sayfa
 - **Uygulanan kurallar:** 4 hazırlık cümlesi, 19 edilgen, 21 "tarafından", 22 "gerçekleştirildi", 23 "-mektedir", 27 "söz konusu"
 - **Silinenler:** "Sizleri planlı bakım çalışmamız hakkında bilgilendirmek istiyoruz."
 - **Korunanlar:** tarih, saatler, bağlantı, taslak uyarısı, özür, selam
-- **Denetim kodu sonucu:** `TAMAM`
+- **Denetim kodu sonucu:** `OK`
 - **Senin kararın:** yok

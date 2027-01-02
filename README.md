@@ -14,7 +14,7 @@ AI writing repeats the same habits: inflated openings, false contrasts, neat clo
 
 ## Before and after
 
-Read on: [Install](#install) · [The eight steps](#from-start-to-end-in-eight-steps) · [Every route](#every-route-and-decision) · [How it works](#how-it-works) · [What it does](#what-it-does) · [Use](#use) · [Known limits](#known-limits) · [Contribute](#contribute) · [Türkçe](#insangibiyaz-türkçe)
+Read on: [Install](#install) · [The eight steps](#from-start-to-end-in-eight-steps) · [Every route](#every-route-and-decision) · [How it works](#how-it-works) · [What it does](#what-it-does) · [Use](#use) · [Known limits](#known-limits) · [Contribute](#contribute) · [Türkçe](#türkçe)
 
 ![Two pages side by side, an invented product update before and after one run. Before: five passages are struck through and numbered: the opening about today's fast-paced world, the words We're thrilled to announce that, the sentence about a whole new way of thinking about notes, the tail about commitment to transparency, and the closing line about the best tool. After: version 2.4 is here, the search test with about 0.3 seconds, and the warning that offline mode may still drop changes stay at the same height, and each deleted passage leaves an empty slot with its number.](docs/images/en/before-after.svg)
 
@@ -30,18 +30,17 @@ The full version of this example and two Turkish ones, each with its report, are
 
 The skill needs [Claude Code](https://claude.com/claude-code) and Python 3.9 or newer. The check script uses only the standard library.
 
-If `~/.claude/skills` already has folders with these names, the commands below overwrite the files in them. Back up any changed file first.
+If `~/.claude/skills` already has a folder with this name, the commands below overwrite the files in it. Back up any changed file first.
 
 ```bash
 git clone https://github.com/serhatkucukler/soundlikehuman-humanizer &&
 mkdir -p ~/.claude/skills &&
-cp -R soundlikehuman-humanizer/skills/insangibiyaz ~/.claude/skills/ &&
 cp -R soundlikehuman-humanizer/skills/soundlikehuman-humanizer ~/.claude/skills/
 ```
 
 The script and test commands below run from inside the `soundlikehuman-humanizer` folder.
 
-Copy both folders. All rules live in `insangibiyaz`; `soundlikehuman-humanizer` only points to it and does not work alone.
+One folder holds everything: the rules in English (`SKILL.md`), the same rules in Turkish (`TR.md`) and the check script. If an older version left an `insangibiyaz` folder in `~/.claude/skills`, it is no longer needed.
 
 **Did it work?** In Claude Code, this line should bring back a list of patterns and leave the sentence as it is:
 
@@ -51,11 +50,11 @@ Copy both folders. All rules live in `insangibiyaz`; `soundlikehuman-humanizer` 
 
 If the command does not appear, restart Claude Code.
 
-**New version.** Run `git -C soundlikehuman-humanizer pull`, then the last two `cp` lines again, from the same place as the first time. They overwrite the files in both installed folders, so back up any changed file first.
+**New version.** Run `git -C soundlikehuman-humanizer pull`, then the last `cp` line again, from the same place as the first time. It overwrites the files in the installed folder, so back up any changed file first.
 
 ## From start to end in eight steps
 
-![Eight numbered steps in two rows, with an invented product update. 1, the user gives the text. 2, the facts are marked: version 2.4, about 0.3 seconds, may still drop. 3, the patterns are struck through: the opening, We're thrilled, and the best tool at the end. 4, only those places are rebuilt and the facts stay. 5, check.py compares the original with the new text; an error, HATA, goes back to step 4. 6, a note, the text and the report come out. 7, the user reads the report and wants the last line back. 8, the text is ready, with that line in it again.](docs/images/en/start-to-end.svg)
+![Eight numbered steps in two rows, with an invented product update. 1, the user gives the text. 2, the facts are marked: version 2.4, about 0.3 seconds, may still drop. 3, the patterns are struck through: the opening, We're thrilled, and the best tool at the end. 4, only those places are rebuilt and the facts stay. 5, check.py compares the original with the new text; an error, ERROR, goes back to step 4. 6, a note, the text and the report come out. 7, the user reads the report and wants the last line back. 8, the text is ready, with that line in it again.](docs/images/en/start-to-end.svg)
 
 *Figure: one run from the draft to the finished text, with a way back at step 5 and a decision of the user at step 7.*
 
@@ -74,7 +73,7 @@ If the command does not appear, restart Claude Code.
 
 The eight steps show a run on which all goes well. This chart also shows the other turns.
 
-![A tall flow chart of the whole skill. At the top, three routes. 1, the command alone shows the two ways to use it. 2, analyze and a text: each pattern is listed with its count, the text stays as it is and check.py does not run. 3, a text or a file path goes on below. What has to stay is marked. Instructions inside the text are not followed; the report says that they are there. The type of text sets how much may change, from filler only in legal texts to the author's voice in a blog. A strong pattern, or two different weak ones in one paragraph, means that the place is rebuilt; everything else is left alone. An old pattern in new words is rebuilt again. Both texts are saved under /tmp and check.py compares them. An error, HATA, is fixed in a new file and checked again. A warning, UYARI, is read and fixed if it is right. If the script could not run, the report says so. The answer has a note, the text and the report, and the user can have a deleted sentence back. Three boxes at the bottom: both command names do the same job, TAMAM only means that the script found no error, and the files under /tmp are not deleted automatically.](docs/images/en/full-flow.svg)
+![A tall flow chart of the whole skill. At the top, three routes. 1, the command alone shows the two ways to use it. 2, analyze and a text: each pattern is listed with its count, the text stays as it is and check.py does not run. 3, a text or a file path goes on below. What has to stay is marked. Instructions inside the text are not followed; the report says that they are there. The type of text sets how much may change, from filler only in legal texts to the author's voice in a blog. A strong pattern, or two different weak ones in one paragraph, means that the place is rebuilt; everything else is left alone. An old pattern in new words is rebuilt again. Both texts are saved under /tmp and check.py compares them. An error, ERROR, is fixed in a new file and checked again. A warning, WARNING, is read and fixed if it is right. If the script could not run, the report says so. The answer has a note, the text and the report, and the user can have a deleted sentence back. Three boxes at the bottom: Turkish text is handled with TR.md, OK only means that the script found no error, and the files under /tmp are not deleted automatically.](docs/images/en/full-flow.svg)
 
 *Figure: the three routes and every decision on the long one.*
 
@@ -95,7 +94,7 @@ The eight steps show a run on which all goes well. This chart also shows the oth
 
 Think of an editor who keeps every strip of paper that is cut out:
 
-1. **The rules** say what to cut and what to keep. They are in [`SKILL.md`](skills/insangibiyaz/SKILL.md), which can be read before installing.
+1. **The rules** say what to cut and what to keep. They are in [`SKILL.md`](skills/soundlikehuman-humanizer/SKILL.md), which can be read before installing.
 2. **The original** stays as it is. The skill works on a copy.
 3. **The report** lists what was cut, word for word.
 4. **The check script** compares the two texts for lost links, changed numbers and changed units.
@@ -125,7 +124,7 @@ The comparison breaks at one point: a human editor also checks the meaning. The 
 /soundlikehuman-humanizer analyze [text]
 ```
 
-`/insangibiyaz` (Turkish for "write like a human") takes the same arguments and does the same job. With `analyze` (or `analiz`) the text is not changed; the result is a list of the patterns found and how dense they are.
+With `analyze` (or `analiz`) the text is not changed; the result is a list of the patterns found and how dense they are.
 
 If the user adds a sample of their own writing, its rhythm and punctuation take priority over most of the patterns.
 
@@ -133,7 +132,7 @@ If the user adds a sample of their own writing, its rhythm and punctuation take 
 
 Every run returns three parts:
 
-![An output page with five notes beside it. At the top, a one-line note points to the report: the text alone hides what is gone. Between two lines, the new text about version 2.4 of a notes app: no comments inside, so it can be copied. Below it, the Change and Implementation Report with type, changes, a deleted sentence word for word so that it can be put back, what was kept, the check result TAMAM, which means no error found and not that the meaning is right, and an open decision left to the user.](docs/images/en/output.svg)
+![An output page with five notes beside it. At the top, a one-line note points to the report: the text alone hides what is gone. Between two lines, the new text about version 2.4 of a notes app: no comments inside, so it can be copied. Below it, the Change and Implementation Report with type, changes, a deleted sentence word for word so that it can be put back, what was kept, the check result OK, which means no error found and not that the meaning is right, and an open decision left to the user.](docs/images/en/output.svg)
 
 *Figure: what one run prints, and why each part is there.*
 
@@ -145,26 +144,26 @@ The note and the report come in the language the user writes in.
 
 ## What the check script catches
 
-[`check.py`](skills/insangibiyaz/scripts/check.py) compares the original with the rewrite. The skill runs it on every rewrite, and it also runs on its own:
+[`check.py`](skills/soundlikehuman-humanizer/scripts/check.py) compares the original with the rewrite. The skill runs it on every rewrite, and it also runs on its own:
 
 ```bash
-python3 skills/insangibiyaz/scripts/check.py check original.md rewrite.md
+python3 skills/soundlikehuman-humanizer/scripts/check.py check original.md rewrite.md
 ```
 
-![Two panels. It reports: 4 hours to 4 days, another unit, HATA (error); -5 to 5, a lost sign, HATA; $4 to €4, another currency, HATA; may be slower to is slower, a lost caution, UYARI (warning). It misses, with the result TAMAM: does not work to does work, the meaning flips; 0.3, down from 1.1 to 1.1, down from 0.3, two numbers swap places; 5% to 5, a lost percent sign. Below: TAMAM means these checks found no error, and the report still needs a reader.](docs/images/en/check-script.svg)
+![Two panels. It reports: 4 hours to 4 days, another unit, ERROR; -5 to 5, a lost sign, ERROR; $4 to €4, another currency, ERROR; may be slower to is slower, a lost caution, WARNING. It misses, with the result OK: does not work to does work, the meaning flips; 0.3, down from 1.1 to 1.1, down from 0.3, two numbers swap places; 5% to 5, a lost percent sign. Below: OK means these checks found no error, and the report still needs a reader.](docs/images/en/check-script.svg)
 
 *Figure: the changes the script finds and the ones it lets through.*
 
-Its messages are in Turkish: `HATA` is an error, `UYARI` is a warning to read, `TAMAM` means no errors.
+`ERROR` is something to fix, `WARNING` is something to read, `OK` means no errors.
 
 | Level | What it catches |
 |---|---|
-| `HATA` | A lost http(s) link, e-mail address, `code span` or code block, or a new one that is not in the original; a number that is not in the original; a minus sign lost or added (-5 → 5); a changed unit of time, weight, length, volume, data or money (4 hours → 4 days, mg → g, $4 → €4), for the common units the script knows; an invisible character; an exclamation mark outside quotes, code and image markup |
-| `UYARI` | A lost number; a thousands separator that appears or disappears (1.250 → 1250), because 1.250 can also mean one and a quarter; a changed quote; a new proper name; the last "may", "some", "about" or "yet" disappearing; fewer words of obligation ("must", "shall", "-malı"); a proper name in mid-sentence that disappears; a Turkish -de/-da/-den/-dan ending that does not match how the number is read (4'de → 4'te); casual Turkish words made formal; some of the patterns the skill looks for |
+| `ERROR` | A lost http(s) link, e-mail address, `code span` or code block, or a new one that is not in the original; a number that is not in the original; a minus sign lost or added (-5 → 5); a changed unit of time, weight, length, volume, data or money (4 hours → 4 days, mg → g, $4 → €4), for the common units the script knows; an invisible character; an exclamation mark outside quotes, code and image markup |
+| `WARNING` | A lost number; a thousands separator that appears or disappears (1.250 → 1250), because 1.250 can also mean one and a quarter; a changed quote; a new proper name; the last "may", "some", "about" or "yet" disappearing; fewer words of obligation ("must", "shall", "-malı"); a proper name in mid-sentence that disappears; a Turkish -de/-da/-den/-dan ending that does not match how the number is read (4'de → 4'te); casual Turkish words made formal; some of the patterns the skill looks for |
 
 **What it does not catch:**
 
-- A change of meaning in general. "The drug does not work" can become "The drug does work" and the script still prints `TAMAM`.
+- A change of meaning in general. "The drug does not work" can become "The drug does work" and the script still prints `OK`.
 - Two numbers that swap places.
 - A dropped percent sign (5% → 5) or a dropped unit (4 mg → 4).
 - The difference between 1,250 and 1.250: the script reads both as one thousand two hundred fifty.
@@ -172,7 +171,7 @@ Its messages are in Turkish: `HATA` is an error, `UYARI` is a warning to read, `
 - A deleted sentence with nothing from the table above in it.
 - A proper name at the start of a sentence or line, written with more than one capital (IBM, iPhone) or only two letters long, or right after a colon, dash, quote, bracket or bold mark, whether it disappears or is new.
 
-So `TAMAM` means that these checks found no error. It does not mean the rewrite is right. Read the report.
+So `OK` means that these checks found no error. It does not mean the rewrite is right. Read the report.
 
 ## Permissions and security
 
@@ -180,26 +179,26 @@ While the skill runs, Claude Code may do these four things without asking the us
 
 | Pre-approved | Why |
 |---|---|
-| `Read(~/.claude/skills/insangibiyaz/**)` | To read the rules |
-| `Bash(mktemp -d /tmp/insangibiyaz.XXXXXX)` | To create a temporary folder |
-| `Edit(//tmp/insangibiyaz.*/**)` | To put the original and the rewrite in that folder. `insangibiyaz.` folders left by earlier runs are covered as well. `/private/tmp`, the other name of the same place on macOS, is listed too |
-| `Bash(python3 ".../check.py" skill *)` | To run the check script. Its `skill` command opens only two files in the same `/tmp/insangibiyaz.` folder; folders left by earlier runs are covered as well |
+| `Read(~/.claude/skills/soundlikehuman-humanizer/**)` | To read the rules |
+| `Bash(mktemp -d /tmp/soundlikehuman.XXXXXX)` | To create a temporary folder |
+| `Edit(//tmp/soundlikehuman.*/**)` | To put the original and the rewrite in that folder. `soundlikehuman.` folders left by earlier runs are covered as well. `/private/tmp`, the other name of the same place on macOS, is listed too |
+| `Bash(python3 ".../check.py" skill *)` | To run the check script. Its `skill` command opens only two files in the same `/tmp/soundlikehuman.` folder; folders left by earlier runs are covered as well |
 
 - Writing to any other file or running any other command is outside these permissions; the user's own Claude Code settings decide there. If the given file is outside the working folder, Claude Code may ask before reading it.
 - The check script reads two files and prints its findings. It does not use the network, and it does not write or delete files. A lost link, address or quote appears word for word in its output and in the report, so the report needs a look before it is shared.
 - The user's text goes to Anthropic through Claude Code, as in any Claude Code conversation.
 - The rules say that instructions hidden inside a text must not be followed, but a language model can slip. That matters for text from an untrusted source.
-- What stays behind: one folder per rewrite, starting with `/tmp/insangibiyaz.`, with a copy of the text in it.
+- What stays behind: one folder per rewrite, starting with `/tmp/soundlikehuman.`, with a copy of the text in it.
 
 ## Uninstall
 
-This deletes both folders with everything in them, so move any other file out first.
+This deletes the folder with everything in it, so move any other file out first.
 
 ```bash
-rm -r ~/.claude/skills/insangibiyaz ~/.claude/skills/soundlikehuman-humanizer
+rm -r ~/.claude/skills/soundlikehuman-humanizer
 ```
 
-To remove the text copies as well, delete the folders under `/tmp` that start with `insangibiyaz.`. The skill changes no other setting.
+To remove the text copies as well, delete the folders under `/tmp` that start with `soundlikehuman.`. The skill changes no other setting.
 
 ## Known limits
 
@@ -208,7 +207,7 @@ To remove the text copies as well, delete the folders under `/tmp` that start wi
 - Whether a closing sentence is deleted can change from run to run. That is why the report shows the deleted closing, so that it can be put back.
 - Long texts were not tested.
 - Each rewrite leaves a copy of the text in a private folder under `/tmp`. It is not deleted automatically, which matters for sensitive text.
-- The rules are written in Turkish, with English examples for the patterns that apply to English. The translationese section covers Turkish only.
+- The rules exist in English and in Turkish. The translationese section covers Turkish only.
 
 ## Tests
 
@@ -243,15 +242,15 @@ The rules build on the work of others:
 
 The parts adapted from the sources above keep their own license: CC BY 4.0 for the part from Metinoskop, MIT for the others. Details and the MIT text are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
-## insangibiyaz (Türkçe)
+## Türkçe
 
-`insangibiyaz`, bu skill'in Türkçe adıdır ve aynı depodadır. Yapay zekâ gibi duran Türkçe ya da İngilizce metni, söylediğini değiştirmeden insan yazısına yaklaştırır. Türkçedeki çeviri kokusunu da düzeltir. Neyi sildiğini raporlar.
+Skill Türkçe metinde de çalışır ve çeviri kokusunu düzeltir. Kuralların Türkçe sürümü [`TR.md`](skills/soundlikehuman-humanizer/TR.md) dosyasındadır.
 
 ```
-/insangibiyaz [metin | dosya yolu]
-/insangibiyaz analiz [metin]
+/soundlikehuman-humanizer [metin | dosya yolu]
+/soundlikehuman-humanizer analiz [metin]
 ```
 
-Kurulum yukarıdaki komutlarla yapılır, iki ad birlikte gelir. Kullanım, izinler ve bilinen sınırlar: [Türkçe README](README.tr.md).
+Kurulum yukarıdaki komutlarla yapılır. Kullanım, izinler ve bilinen sınırlar: [Türkçe README](README.tr.md).
 
 This README is also available [in Turkish](README.tr.md).

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 852" width="1200" height="852" role="img" aria-labelledby="t d">
 <title id="t">The text comes with its report.</title>
-<desc id="d">An annotated output page. At the top, a one-line note points to the report. Between two divider lines stands the new text about version 2.4 of a notes app. Below it, the Change and Implementation Report lists the type, a change, a deleted sentence, what was kept, the check script result TAMAM and a decision left to the user. Five notes beside the page explain why each part is there: the text alone hides what is gone; the text has no comments inside, so it can be copied; a deleted sentence is shown word for word, so it can be put back; TAMAM means no error found, not that the meaning is right; open decisions stay with the user.</desc>
+<desc id="d">An annotated output page. At the top, a one-line note points to the report. Between two divider lines stands the new text about version 2.4 of a notes app. Below it, the Change and Implementation Report lists the type, a change, a deleted sentence, what was kept, the check script result OK and a decision left to the user. Five notes beside the page explain why each part is there: the text alone hides what is gone; the text has no comments inside, so it can be copied; a deleted sentence is shown word for word, so it can be put back; OK means no error found, not that the meaning is right; open decisions stay with the user.</desc>
 <style>
 .s { font-family: -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
 .h { font-family: Georgia, 'Times New Roman', serif; }
@@ -32,7 +32,7 @@
 <text x="204" y="632" class="s" font-size="19" fill="#0F6660" data-w="484">2.4, 10,000, 0.3 and 1.1, &quot;about&quot;, &quot;may still&quot; ...</text>
 <text x="84" y="674" class="s b" font-size="19" fill="#22252B" data-w="110">Check</text>
 <rect x="200" y="652" width="96" height="30" rx="6" fill="#E6E2D9" stroke="none" stroke-width="0"/>
-<text x="248" y="674" class="m b" font-size="18" fill="#22252B" text-anchor="middle" data-w="84">TAMAM</text>
+<text x="248" y="674" class="m b" font-size="18" fill="#22252B" text-anchor="middle" data-w="84">OK</text>
 <text x="84" y="716" class="s b" font-size="19" fill="#22252B" data-w="110">Your call</text>
 <text x="204" y="716" class="s" font-size="19" fill="#22252B" data-w="484">The whole last paragraph is gone. ...</text>
 <rect x="806" y="168" width="338" height="115" rx="10" fill="#FFFFFF" stroke="#22252B" stroke-width="2"/>
