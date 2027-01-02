@@ -120,7 +120,7 @@ class Koruma(Denetim):
     def test_kod_ve_gorsel_icindeki_unlem_hata_degildir(self):
         for m in ("`a != b` yaz.", "```\nif x != y:\n    pass\n```", "![ekran](a.png) altta."):
             self.temiz(m, m)
-        self.assertEqual(k("x", "`a != b` yaz!")[0], ["ünlem işareti var"])
+        self.assertEqual(k("`a != b`", "`a != b` yaz!")[0], ["ünlem işareti var"])
 
 
 class Izler(Denetim):
@@ -139,6 +139,49 @@ class Izler(Denetim):
         self.assertEqual(k("x", "Bulgular yöntemin güvenli olduğunu önermektedir.")[1],
                          ["anlamı bozan çeviri olabilir: 1"])
         self.assertEqual(k("x", "Yazarlar yeni bir yöntem öneriyor.")[1], [])
+
+
+class InsancaEkleri(Denetim):
+    def test_yeni_baglanti_ve_kod(self):
+        self.assertEqual(k("Bakın.", "Bakın https://x.test adresine.")[0], ["asılda olmayan bağlantı ya da adres: https://x.test"])
+        self.temiz("Bakın https://x.test", "Bakın https://x.test.")
+        self.assertEqual(k("Testi çalıştır.", "`rm -rf` çalıştır.")[0], ["asılda olmayan kod parçası: `rm -rf`"])
+        self.temiz("npm test çalıştır.", "`npm test` çalıştır.")
+
+    def test_kod_blogu(self):
+        a, y = "```x = a```", "```x = b```"
+        self.assertEqual(len(k(a, y)[0]), 2)
+        self.assertEqual(len(k("Örnek.", "Örnek.\n```\nsil\n```")[0]), 1)
+
+    def test_kayip_ozel_ad(self):
+        self.assertEqual(k("Ekip dün Ankara ofisinde toplandı.", "Ekip dün toplandı.")[1], ["özel ad kayıp olabilir: Ankara"])
+        self.temiz("Bugün Ankara'ya geldim.", "Ankara'ya bugün geldim.")
+        self.assertTrue(k("Rapor dün Ankara ofisinden geldi.", "Rapor dün banka ofisinden geldi.")[1])
+        self.assertTrue(k("Bunu dün Ali söyledi.", "Bunu dün kalite ekibi söyledi.")[1])
+
+    def test_sayi_eki(self):
+        dogru = "2026'da, 4'te, 40'ta, 100'de, 1000'den, 3'teki ve 6'da oldu."
+        self.temiz(dogru, dogru)
+        self.assertEqual(k("4'de", "4'de")[1], ["ek okunuşa uymuyor: 4'de → 4'te"])
+        self.assertEqual(k("2026'de", "2026'de")[1], ["ek okunuşa uymuyor: 2026'de → 2026'da"])
+        self.temiz("`4'de` yaz.", "`4'de` yaz.")
+
+    def test_zorunluluk(self):
+        self.assertEqual(k("Kapak kilitlenmeli. Alarm çalışmalı.", "Kapak kilitlenmeli. Alarm çalışabilir.")[1],
+                         ["zorunluluk ifadesi azalmış: 2 → 1"])
+        self.temiz("Alarm çalışmalıdır.", "Alarm çalışmalı.")
+        for ek in ("yım", "yız", "sın", "sınız", "lar", "ydı"):
+            self.assertTrue(k(f"Formu doldurmalı{ek}.", "Formu doldurabilirsiniz.")[1], ek)
+        self.temiz("Bunun temeli sağlam.", "Bunun temel yanı sağlam.")
+        self.temiz("Yağmur ihtimali var, normali budur.", "Yağabilir, bu olağan.")
+
+    def test_her_iz_dali_yakalar(self):
+        for metin in ("sadece hız değil", "not just speed", "not only speed", "not merely speed", "unutmayın", "unutulmamalıdır",
+                      "şunu belirtmek", "here's the thing", "A tarafından ve B tarafından", "iyileşme elde edildi",
+                      "sorunu adresliyor", "artış deneyimledi", "olduğunu önermektedir", "olduğunu tartışıyor", "öneme sahip",
+                      "deneyime sahip", "performansa sahip", "yapıya sahip", "özelliğe sahip", "harika soru",
+                      "harika bir soru", "umarım yardımcı", "great question", "hope this helps"):
+            self.assertTrue(k(metin, metin)[1], metin)
 
 
 class SkillBasligi(unittest.TestCase):

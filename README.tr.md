@@ -30,6 +30,8 @@ Aynı şeyin İngilizce bir örnekteki görünümü:
 
 Türkçe örneğin tamamı, bir müşteri duyurusu ve bir İngilizce metin, raporlarıyla birlikte [examples/](examples/) klasöründe. Üç metin de uydurma.
 
+![Yapay zekâ dolgusunu kesmeyi anlatan İngilizce kart: 2.4 sürümünü duyuran taslak, yanında yeni metin ve silinen iki cümleyi listeleyen rapor.](docs/images/en/social-preview.svg)
+
 ## Kurulum
 
 [Claude Code](https://claude.com/claude-code) ve Python 3.9 ya da daha yenisi gerekir. Denetim kodu ek paket istemez.
@@ -161,8 +163,8 @@ python3 skills/insangibiyaz/scripts/check.py kontrol asil.md yeni.md
 
 | Düzey | Yakaladığı |
 |---|---|
-| `HATA` | Kaybolan http(s) bağlantısı, e-posta adresi ya da tek satırlık `kod parçası`; asılda olmayan sayı; düşen ya da eklenen eksi işareti (-5 → 5); değişen süre, ağırlık, uzunluk, hacim, veri ya da para birimi (4 saat → 4 gün, mg → g, 4 dolar → 4 euro), kodun tanıdığı yaygın birimlerde; görünmez karakter; alıntı, kod ve görsel işareti dışında ünlem |
-| `UYARI` | Kaybolan sayı; eklenen ya da kalkan binlik ayırıcı (1.250 → 1250), çünkü 1.250 İngilizcede bir tam dörtte bir demektir; değişen alıntı; yeni özel ad; metinde hiç kalmayan "-ebilir", "bazı", "yaklaşık", "henüz"; resmîleşen gündelik kelime; skill'in aradığı kalıplardan bir kısmı |
+| `HATA` | Kaybolan http(s) bağlantısı, e-posta adresi, `kod parçası` ya da kod bloğu, asılda olmayan yenisi de; asılda olmayan sayı; düşen ya da eklenen eksi işareti (-5 → 5); değişen süre, ağırlık, uzunluk, hacim, veri ya da para birimi (4 saat → 4 gün, mg → g, 4 dolar → 4 euro), kodun tanıdığı yaygın birimlerde; görünmez karakter; alıntı, kod ve görsel işareti dışında ünlem |
+| `UYARI` | Kaybolan sayı; eklenen ya da kalkan binlik ayırıcı (1.250 → 1250), çünkü 1.250 İngilizcede bir tam dörtte bir demektir; değişen alıntı; yeni özel ad; metinde hiç kalmayan "-ebilir", "bazı", "yaklaşık", "henüz"; azalan zorunluluk sözü ("-malı", "zorunlu", "must"); cümle ortasındaki bir özel adın kaybolması; sayıya gelen ve okunuşa uymayan -de/-da/-den/-dan eki (4'de → 4'te); resmîleşen gündelik kelime; skill'in aradığı kalıplardan bir kısmı |
 
 **Yakalamadıkları:**
 
@@ -172,7 +174,7 @@ python3 skills/insangibiyaz/scripts/check.py kontrol asil.md yeni.md
 - 1,250 ile 1.250 arasındaki fark: kod ikisini de bin iki yüz elli diye okur.
 - Kodun tanımadığı birimler: inç, mil gibi.
 - Silinen cümle, içinde yukarıdaki tablodan bir şey yoksa.
-- Kaybolan özel ad, bir de cümle başına eklenen yeni özel ad.
+- Cümle ya da satır başındaki, birden çok büyük harfli (IBM, iPhone) ya da iki harfli, ya da iki nokta, tire, tırnak, parantez veya kalın işaretinin hemen ardından gelen özel ad, kaybolsa da yeni eklense de.
 
 Yani `TAMAM`, bu denetimlerde hata çıkmadığını gösterir; metnin doğru olduğunu göstermez. Raporun okunması gerekir.
 
@@ -222,14 +224,14 @@ Testler denetim kodunu sınar, düzeltilen metnin ne kadar iyi olduğunu ölçme
 
 ## Katkı
 
-Issue ve pull request açılabilir, Türkçe ya da İngilizce. Katkı için kod bilmek gerekmez.
+Yardımına sevinirim, bunun için kod yazman da gerekmiyor. GitHub'daki ilk katkın olacaksa burası başlamak için güzel bir yer. Türkçe de yazabilirsin, İngilizce de.
 
-- **Kodsuz:** yanlış çıkan kısa ve uydurma bir metin, bir dil hatası ya da yeni bir İngilizce örnek.
-- **Kodla:** `check.py` kodunun kaçırdığı bir durum (ör. "5 miles" yerine "5 km" yazılması), başarısız bir test ve düzeltmesiyle. Testler `python3 tests/test_check.py` ile çalışır.
+- **Kodsuz:** yanlış çıkan kısa ve uydurma bir metin paylaş, bir dil hatasını göster ya da yeni bir İngilizce örnek ekle.
+- **Kodla:** `check.py` bazı durumları kaçırıyor, örneğin "5 miles" yerine "5 km" yazılmasını. Birini seç, başarısız bir testle düzeltmesini gönder. Testleri `python3 tests/test_check.py` çalıştırır.
 
-Küçük düzeltme doğrudan pull request olabilir. Yeni bir kural için önce [issue](https://github.com/serhatkucukler/soundlikehuman-humanizer/issues/new/choose) açılır. Kabul edilen değişiklik sonraki sürümle yayımlanır ve katkı verenin adı orada anılır.
+Küçük bir şey mi buldun? Doğrudan pull request gönder. Yeni bir kural için önce [bir issue aç](https://github.com/serhatkucukler/soundlikehuman-humanizer/issues/new/choose), birlikte düşünelim. Yarım kalmış fikirler de olur. Değişikliğin eklenirse sürüm notlarında adın geçer.
 
-Pull request açan kişi, işin kendisine ait olduğunu ya da kaynağını belirttiğini onaylar ve onu bu deponun lisansıyla paylaşır. Issue'lar herkese açıktır, kişisel veri ve özel metin eklenmez.
+İki küçük rica. Paylaştığın iş senin olsun ya da kaynağını yaz; pull request açarak onu bu deponun lisansıyla paylaşmayı kabul edersin. Issue'ları herkes görebilir, kişisel bilgi ve özel metin yazma.
 
 ## Teşekkür ve lisanslar
 

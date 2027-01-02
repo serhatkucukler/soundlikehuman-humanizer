@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640">
+<style>
+text { fill: #20222B; }
+.s { font-family: -apple-system, 'Helvetica Neue', Arial, sans-serif; }
+.h { font-family: Georgia, 'Times New Roman', serif; }
+.b { font-weight: 700; }
+.mu { fill: #5B5F6B; } .cut { fill: #A63D22; } .keep { fill: #0F6660; }
+</style>
+<defs>
+<marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0F6660"/></marker>
+</defs>
+<rect width="1280" height="640" fill="#F5F4EE"/>
+<text x="64" y="112" class="h b" font-size="58">Cut the AI filler.</text>
+<text x="64" y="180" class="h b" font-size="58">See every sentence that was cut.</text>
+
+<rect x="64" y="228" width="540" height="282" rx="12" fill="#FFFFFF" stroke="#D5D0C4" stroke-width="3"/>
+<text x="92" y="272" class="s b mu" font-size="25">AI draft</text>
+<text x="92" y="324" class="s cut" font-size="31">We're thrilled to share this news.</text>
+<path d="M90 314H546" stroke="#A63D22" stroke-width="3"/>
+<text x="92" y="368" class="s" font-size="31">Version 2.4 is here.</text>
+<text x="92" y="424" class="s" font-size="31">Offline mode <tspan class="b keep">may</tspan> drop changes.</text>
+<text x="92" y="480" class="s cut" font-size="31">The best tool is the one you use.</text>
+<path d="M90 470H544" stroke="#A63D22" stroke-width="3"/>
+
+<path d="M616 369H660" fill="none" stroke="#0F6660" stroke-width="6" marker-end="url(#k)"/>
+
+<rect x="676" y="228" width="540" height="136" rx="12" fill="#FFFFFF" stroke="#0F6660" stroke-width="3"/>
+<text x="704" y="272" class="s b keep" font-size="25">New text</text>
+<text x="704" y="310" class="s" font-size="28">Version 2.4 is here.</text>
+<text x="704" y="346" class="s" font-size="28">Offline mode <tspan class="b keep">may</tspan> drop changes.</text>
+
+<rect x="676" y="380" width="540" height="130" rx="12" fill="#FBEAE5" stroke="#A63D22" stroke-width="3"/>
+<text x="704" y="422" class="s b cut" font-size="25">Report: deleted</text>
+<text x="704" y="460" class="s" font-size="28">"We're thrilled to share this news."</text>
+<text x="704" y="494" class="s" font-size="28">"The best tool is the one you use."</text>
+
+<text x="64" y="568" class="s b" font-size="30">Claude Code skill for Turkish and English text</text>
+<text x="64" y="606" class="s mu" font-size="24">github.com/serhatkucukler/soundlikehuman-humanizer</text>
+</svg>

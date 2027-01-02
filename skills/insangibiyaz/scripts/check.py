@@ -57,6 +57,14 @@ _AYNI_BIRIM = {"$": "usd", "dolar": "usd", "dollar": "usd", "€": "eur", "euro"
                "miligram": "mg", "lt": "l", "litre": "l", "santilitre": "cl", "mililitre": "ml", "metre": "m",
                "kilometre": "km", "santimetre": "cm", "milimetre": "mm"}
 _KOD = re.compile(r"`[^`\n]+`")
+_BLOK = re.compile(r"(?s)```.*?```")
+# Sayıya gelen bulunma/ayrılma eki okunuşa uyar: 2026'da (altı), 4'te (dört). Fikir: insanca (MIT); kod bizim.
+_EK = re.compile(r"(?<![\w.,:/-])(\d+)['’]([dt][ae])(?=(?:n|ki|ydi|dir)?\b)")
+_BIRLER = ["", "bir", "iki", "üç", "dört", "beş", "altı", "yedi", "sekiz", "dokuz"]
+_ONLAR = ["", "on", "yirmi", "otuz", "kırk", "elli", "altmış", "yetmiş", "seksen", "doksan"]
+# Zorunluluk sayılır: "Alarm çalışmalı" → "çalışabilir" olursa sayı düşer.
+_ZORUNLU = re.compile(r"\b(?!(?:temel|ihtimal|ihmal|normal|minimal|maksimal|optimal|formal|kemal|cemal)[ıi])\w{2,}m[ea]l[ıi](?:d[ıi]r(?:l[ae]r)?|y[ıi][mz]|s[ıi]n(?:[ıi]z)?|l[ae]r|y(?:d[ıi]|m[ıi]ş)\w*)?\b|\bzorunda\w*|\bzorunlu\w*"
+                      r"|\bgerek(?:iyor|ir|mektedir|li)\w*|\bmust\b|\bshall\b")
 _OZELAD = re.compile(r"(?<=[^\s.!?:…\"“”\n—–-] )[A-ZÇĞİÖŞÜ][a-zçğıöşü]{2,}")
 _YUKSELT = [("sadece", "yalnızca"), ("lazım", "gerek"), ("sene", "yıl"), ("mesela", "örneğin"), ("beraber", "birlikte")]
 
@@ -80,6 +88,41 @@ def _say(kelime, metin):
 
 def _kucuk(s):
     return s.replace("İ", "i").replace("I", "ı").lower()
+
+
+def _baglar(metin):
+    """Bağlantı ve adresler; cümle sonu noktalaması adrese sayılmaz."""
+    return {b.rstrip(".,;:!?'’") for b in _BAG.findall(metin)}
+
+
+def _son_sozcuk(n):
+    """Sayı okununca son duyulan sözcük: 2026 -> altı, 2000 -> bin."""
+    if n % 10:
+        return _BIRLER[n % 10]
+    if n % 100:
+        return _ONLAR[n % 100 // 10]
+    if n == 0:
+        return "sıfır"
+    if n % 1000:
+        return "yüz"
+    return "bin" if n % 10**6 else "milyon" if n % 10**9 else "milyar"
+
+
+def _ek_hatalari(metin):
+    bulunan = []
+    for m in _EK.finditer(metin):
+        sozcuk = _son_sozcuk(int(m.group(1)))
+        unlu = "e" if [c for c in sozcuk if c in "aeıioöuü"][-1] in "eiöü" else "a"
+        dogru = ("t" if sozcuk[-1] in "fstkçşhp" else "d") + unlu
+        if m.group(2) != dogru:
+            bulunan.append(f"{m.group()} → {m.group(1)}'{dogru}")
+    return bulunan
+
+
+def _ad_var(ad, havuz):
+    """Ad, küçük harfli metinde bir kelimenin başında geçiyor mu? Ekler için sondan en çok 3 harf esner, 4'ün altına inmez."""
+    kok = _kucuk(ad)[:max(min(len(ad), 4), len(ad) - 3)]
+    return re.search(rf"\b{re.escape(kok)}", havuz) is not None
 
 
 def _govde(metin):
@@ -110,8 +153,11 @@ def _binlikler(metin):
 def kontrol(asil, yeni):
     """(hatalar, uyarilar) döndürür."""
     hata, uyari = [], []
-    for b in sorted(set(_BAG.findall(asil)) - set(_BAG.findall(yeni))):
+    for b in sorted(_baglar(asil) - _baglar(yeni)):
         hata.append(f"bağlantı ya da adres kayıp: {b}")
+    for b in sorted(_baglar(yeni) - _baglar(asil)):
+        if b not in asil:
+            hata.append(f"asılda olmayan bağlantı ya da adres: {b}")
     a, y = _sayilar(asil), _sayilar(yeni)
     kayip, yabanci = a - y, set(y) - set(a)     # tekrar sayısı da önemli: "%15" ile "15 dakika"
     for s in sorted(kayip):
@@ -132,12 +178,23 @@ def kontrol(asil, yeni):
     for s, b in sorted(_birimler(yeni) - _birimler(asil)):
         if s in sayilar_ayni:
             hata.append(f"birim değişmiş: {s} {b}")
-    for c in sorted(set(_KOD.findall(asil)) - set(_KOD.findall(yeni))):
+    blok_a, blok_y = Counter(_BLOK.findall(asil)), Counter(_BLOK.findall(yeni))
+    for ad, fark in (("kayıp ya da değişmiş", blok_a - blok_y), ("asılda olmayan", blok_y - blok_a)):
+        for c in sorted(fark):
+            hata.append(f"{ad} kod bloğu: {' '.join(c.split())[:60]}")
+    kod_a, kod_y = set(_KOD.findall(_BLOK.sub(" ", asil))), set(_KOD.findall(_BLOK.sub(" ", yeni)))
+    for c in sorted(kod_a - kod_y):
         hata.append(f"kod parçası kayıp: {c}")
+    for c in sorted(kod_y - kod_a):
+        if c.strip("`") not in asil:               # var olan sözü tırnağa almak yeni bilgi değildir
+            hata.append(f"asılda olmayan kod parçası: {c}")
     havuz = _kucuk(asil)
     for ad in sorted(set(_OZELAD.findall(_BAG.sub(" ", yeni)))):
-        if _kucuk(ad)[:max(3, len(ad) - 3)] not in havuz:
+        if not _ad_var(ad, havuz):
             uyari.append(f"asılda olmayan özel ad: {ad}")
+    for ad in sorted(set(_OZELAD.findall(_BAG.sub(" ", asil)))):
+        if not _ad_var(ad, _kucuk(yeni)):
+            uyari.append(f"özel ad kayıp olabilir: {ad}")
     for sade, resmi in _YUKSELT:
         if _say(sade, asil) > _say(sade, yeni) and _say(resmi, yeni) > _say(resmi, asil):
             uyari.append(f"gündelik kelime resmîleşmiş: {sade} → {resmi}")
@@ -147,6 +204,9 @@ def kontrol(asil, yeni):
     for ad, kalip in _KESINLIK.items():
         if re.search(kalip, _kucuk(asil)) and not re.search(kalip, _kucuk(yeni)):
             uyari.append(f"kesinlik derecesi değişmiş olabilir: {ad}")
+    once_z, sonra_z = (len(_ZORUNLU.findall(_kucuk(_govde(m)))) for m in (asil, yeni))
+    if sonra_z < once_z:
+        uyari.append(f"zorunluluk ifadesi azalmış: {once_z} → {sonra_z}")
     if _GIZLI.search(yeni):
         hata.append("görünmez karakter var")
     govde = _govde(yeni)
@@ -157,6 +217,8 @@ def kontrol(asil, yeni):
     tire = len(_TIRE.findall(satirsiz))
     if tire and (turkce or tire >= 2):
         uyari.append(f"cümle içinde uzun tire: {tire}")
+    for e in _ek_hatalari(govde):
+        uyari.append(f"ek okunuşa uymuyor: {e}")
     if len(_MEKTEDIR.findall(_kucuk(govde))) >= 2:
         uyari.append(f"-mektedir yığılması: {len(_MEKTEDIR.findall(_kucuk(govde)))}")
     for kalip, ad in _IZLER:

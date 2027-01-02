@@ -24,6 +24,8 @@ The opening and the self-praise are gone. "May still" stays, because removing it
 
 The full version of this example and two Turkish ones, each with its report, are in [examples/](examples/). All three texts are invented.
 
+![A card with the line Cut the AI filler: an AI draft about version 2.4 next to the new text, and a report that lists the two deleted sentences.](docs/images/en/social-preview.svg)
+
 ## Install
 
 The skill needs [Claude Code](https://claude.com/claude-code) and Python 3.9 or newer. The check script uses only the standard library.
@@ -157,8 +159,8 @@ Its messages are in Turkish: `HATA` is an error, `UYARI` is a warning to read, `
 
 | Level | What it catches |
 |---|---|
-| `HATA` | A lost http(s) link, e-mail address or one-line `code span`; a number that is not in the original; a minus sign lost or added (-5 → 5); a changed unit of time, weight, length, volume, data or money (4 hours → 4 days, mg → g, $4 → €4), for the common units the script knows; an invisible character; an exclamation mark outside quotes, code and image markup |
-| `UYARI` | A lost number; a thousands separator that appears or disappears (1.250 → 1250), because 1.250 can also mean one and a quarter; a changed quote; a new proper name; the last "may", "some", "about" or "yet" disappearing; casual Turkish words made formal; some of the patterns the skill looks for |
+| `HATA` | A lost http(s) link, e-mail address, `code span` or code block, or a new one that is not in the original; a number that is not in the original; a minus sign lost or added (-5 → 5); a changed unit of time, weight, length, volume, data or money (4 hours → 4 days, mg → g, $4 → €4), for the common units the script knows; an invisible character; an exclamation mark outside quotes, code and image markup |
+| `UYARI` | A lost number; a thousands separator that appears or disappears (1.250 → 1250), because 1.250 can also mean one and a quarter; a changed quote; a new proper name; the last "may", "some", "about" or "yet" disappearing; fewer words of obligation ("must", "shall", "-malı"); a proper name in mid-sentence that disappears; a Turkish -de/-da/-den/-dan ending that does not match how the number is read (4'de → 4'te); casual Turkish words made formal; some of the patterns the skill looks for |
 
 **What it does not catch:**
 
@@ -168,7 +170,7 @@ Its messages are in Turkish: `HATA` is an error, `UYARI` is a warning to read, `
 - The difference between 1,250 and 1.250: the script reads both as one thousand two hundred fifty.
 - Units the script does not know, such as inches or miles.
 - A deleted sentence with nothing from the table above in it.
-- A proper name that disappears, or a new one at the start of a sentence.
+- A proper name at the start of a sentence or line, written with more than one capital (IBM, iPhone) or only two letters long, or right after a colon, dash, quote, bracket or bold mark, whether it disappears or is new.
 
 So `TAMAM` means that these checks found no error. It does not mean the rewrite is right. Read the report.
 
@@ -218,14 +220,14 @@ The tests cover the check script. They do not measure how good the rewrites are.
 
 ## Contribute
 
-Issues and pull requests are welcome, in English or Turkish. No code is needed to help.
+I'd love your help with this, and you don't need to write code. If this would be your first contribution on GitHub, this is a good place to start. English and Turkish are both fine.
 
-- **Without code:** a short invented text that came out wrong, a language mistake, or one more English example.
-- **With code:** a case that `check.py` misses, such as "5 miles" turning into "5 km", with a failing test and the fix. The tests run with `python3 tests/test_check.py`.
+- **Without code:** share a short made-up text that came out wrong, point out a language mistake, or add one more English example.
+- **With code:** `check.py` misses some cases, such as "5 miles" turning into "5 km". Pick one and send a failing test with the fix. `python3 tests/test_check.py` runs the tests.
 
-A small fix can go straight to a pull request. A new rule starts with [an issue](https://github.com/serhatkucukler/soundlikehuman-humanizer/issues/new/choose). An accepted change ships with the next release, and the contributor is credited there.
+Found something small? Send a pull request straight away. For a new rule, [open an issue](https://github.com/serhatkucukler/soundlikehuman-humanizer/issues/new/choose) first so we can think it through together. Half-formed ideas are welcome too. If your change goes in, your name goes in the release notes.
 
-By opening a pull request, the contributor confirms that the work is their own or names its source, and shares it under this repository's license. Issues are public, so personal data and private text do not belong there.
+Two small things. Please share work that is your own, or name its source; by opening a pull request, you agree to share it under this repository's license. Issues are public, so leave personal details and private text out.
 
 ## Credits and licenses
 

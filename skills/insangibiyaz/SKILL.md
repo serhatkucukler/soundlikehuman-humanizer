@@ -26,7 +26,7 @@ allowed-tools: Read(~/.claude/skills/insangibiyaz/**), Edit(//tmp/insangibiyaz.*
 
 | Tür | Ne kadar dokunulur |
 |---|---|
-| Hukuki, resmî | Yalnız dolgu ve noktalama |
+| Hukuki, resmî, teknik şartname | Yalnız dolgu ve noktalama; şartnamenin "-malıdır" ve "-ecektir" kipi kalır |
 | Akademik, rapor | "-mektedir", edilgen ve çekince kalabilir; yalnız yığılma azalır |
 | İş yazışması, müşteri duyurusu | Konuşur gibi sadeleştir ("yaşanmamıştır" → "yaşanmadı"); özür ve istek kalsın, kalıp nezaket gitsin ("lütfen çekinmeyin" → "yazabilirsiniz") |
 | Blog, sosyal medya | Ritim serbest, yazarın sesi önde |
@@ -74,7 +74,7 @@ Gündelik metinde düzelt. Resmî ve akademik metinde yalnız yığılmayı azal
 | 28 | "iyileşme elde edildi", "artış deneyimledi", "sorunu adresliyor", "bu konuya dokunuyor" | "iyileşti" (neyin azaldığı metinde yazıyorsa "hata azaldı"), "arttı", "sorunu ele alıyor" (çözdüğü yazıyorsa "çözüyor"), "bu konuyla ilgili" |
 | 29 | Okura dönük boş "olur": "Pro'da ücretsiz olur" | "Pro'da ücretsiz kullanabilirsin"; kural, tarif ve slogan kalır |
 
-**Anlamı bozan çeviri, her türde düzelt:** "bulgular ... olduğunu önermektedir" (suggest) → "düşündürüyor"; "yazarlar ... olduğunu tartışıyor" (argue) → "savunuyor"; "deney salı günü yer aldı" → "yapıldı". Hangi anlamın kastedildiği belli değilse dokunma, raporun "Senin kararın" satırına not düş.
+**Anlamı bozan çeviri, her türde düzelt:** "bulgular ... olduğunu önermektedir" (suggest) → "düşündürüyor"; "yazarlar ... olduğunu tartışıyor" (argue) → "savunuyor"; "deney salı günü yer aldı" → "yapıldı"; "aktüel maliyet" (actual) → "gerçekleşen maliyet"; "3 faktörü ile" (by a factor of) → artışta "üç katına çıktı", azalışta "üçte birine indi"; istatistik testinden söz eden metinde "önemli fark" (significant) → "istatistiksel olarak anlamlı fark", olumsuzsa olumsuz kalır. Hangi anlamın kastedildiği belli değilse dokunma, raporun "Senin kararın" satırına not düş.
 
 **Şüphede geri çeviri:** Cümle kelime kelime İngilizceye dönüyorsa düşünceyi Türkçe baştan kur; eş anlamlı koymak düzeltme sayılmaz. Doğal Türkçe olduğu hâlde İngilizceye de uyan cümleye dokunma.
 
